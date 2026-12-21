@@ -1,5 +1,5 @@
 window.BCJN_BEHEER_BASE = {
-  "generated": "18 december 2026",
+  "generated": "21 december 2026",
   "weeks": [
     {
       "id": "w29",
@@ -6727,28 +6727,50 @@ window.BCJN_BEHEER_BASE = {
     }
   ],
   "sourceCheck": {
-    "lastCheckedAt": "2026-12-18T18:16:46.230Z",
+    "lastCheckedAt": "2026-12-21T15:57:41.437Z",
     "reviewFile": "website-bestanden/data/offers_pending_review.json",
     "sourcesChecked": 40,
-    "sourcesWithChanges": 25,
-    "newCandidateCount": 0
+    "sourcesWithChanges": 32,
+    "newCandidateCount": 26
   },
   "sourceReview": {
-    "generatedAt": "2026-12-18T18:16:46.230Z",
-    "pendingCount": 243,
-    "newCount": 0,
-    "changedSourceCount": 25,
+    "generatedAt": "2026-12-21T15:57:41.437Z",
+    "pendingCount": 252,
+    "newCount": 26,
+    "changedSourceCount": 32,
     "changedSources": [
       {
         "id": "beuningen-samen-jongeren",
         "name": "Beuningen Samen agenda jongeren",
-        "url": "https://beuningensamen.nl/agenda?date_from=14-12-2026&leeftijd_beuningensamen%5B%5D=1886",
+        "url": "https://beuningensamen.nl/agenda?date_from=21-12-2026&leeftijd_beuningensamen%5B%5D=1886",
         "region": "Beuningen",
         "mode": "agenda-beuningen",
-        "newItemCount": 0,
+        "newItemCount": 17,
         "itemCount": 32,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
+      },
+      {
+        "id": "land-van-cuijk-2027-01",
+        "name": "Land van Cuijk Uitagenda 01-2027",
+        "url": "https://www.landvancuijk.nl/agenda/2027/01/",
+        "region": "Land van Cuijk",
+        "mode": "agenda-events",
+        "newItemCount": 8,
+        "itemCount": 68,
+        "pageChanged": true,
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
+      },
+      {
+        "id": "land-van-cuijk-2026-12",
+        "name": "Land van Cuijk Uitagenda 12-2026",
+        "url": "https://www.landvancuijk.nl/agenda/2026/12/",
+        "region": "Land van Cuijk",
+        "mode": "agenda-events",
+        "newItemCount": 1,
+        "itemCount": 152,
+        "pageChanged": true,
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "billybird-hemelrijk",
@@ -6759,7 +6781,40 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
+      },
+      {
+        "id": "debastei-agenda",
+        "name": "De Bastei agenda",
+        "url": "https://www.debastei.nl/nl/agenda",
+        "region": "Nijmegen",
+        "mode": "fingerprint",
+        "newItemCount": 0,
+        "itemCount": 0,
+        "pageChanged": true,
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
+      },
+      {
+        "id": "de-wijchense-berg",
+        "name": "De Wijchense Berg",
+        "url": "https://www.dewijchenseberg.nl/",
+        "region": "In de regio (10-30 km)",
+        "mode": "fingerprint",
+        "newItemCount": 0,
+        "itemCount": 0,
+        "pageChanged": true,
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
+      },
+      {
+        "id": "escape-boot-nijmegen",
+        "name": "Escape Boot Nijmegen",
+        "url": "https://escapebootnijmegen.nl/",
+        "region": "Dichtbij (0-10 km)",
+        "mode": "fingerprint",
+        "newItemCount": 0,
+        "itemCount": 0,
+        "pageChanged": true,
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "focus-arnhem-agenda",
@@ -6770,7 +6825,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "gamestate-arnhem",
@@ -6781,7 +6836,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "beuningen-events",
@@ -6792,7 +6847,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "grip-boulderhal",
@@ -6803,29 +6858,40 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
-        "id": "land-van-cuijk-2027-01",
-        "name": "Land van Cuijk Uitagenda 01-2027",
-        "url": "https://www.landvancuijk.nl/agenda/2027/01/",
-        "region": "Land van Cuijk",
-        "mode": "agenda-events",
+        "id": "intonijmegen-festivalwijzer",
+        "name": "Into Nijmegen festivalwijzer",
+        "url": "https://www.intonijmegen.com/zien-en-doen/cultuur-nijmegen/festival/festivalwijzer-nijmegen",
+        "region": "Nijmegen",
+        "mode": "fingerprint",
         "newItemCount": 0,
-        "itemCount": 60,
+        "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
-        "id": "land-van-cuijk-2026-12",
-        "name": "Land van Cuijk Uitagenda 12-2026",
-        "url": "https://www.landvancuijk.nl/agenda/2026/12/",
-        "region": "Land van Cuijk",
-        "mode": "agenda-events",
+        "id": "into-nijmegen-agenda",
+        "name": "Into Nijmegen Uitagenda",
+        "url": "https://www.intonijmegen.com/agenda/agenda-overzicht",
+        "region": "Nijmegen",
+        "mode": "fingerprint",
         "newItemCount": 0,
-        "itemCount": 151,
+        "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
+      },
+      {
+        "id": "intonijmegen-weektips",
+        "name": "Into Nijmegen weektips",
+        "url": "https://www.intonijmegen.com/blijf-op-de-hoogte/nieuws/weektips",
+        "region": "Nijmegen",
+        "mode": "fingerprint",
+        "newItemCount": 0,
+        "itemCount": 0,
+        "pageChanged": true,
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "lux-programma",
@@ -6836,29 +6902,40 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
-        "id": "museumpark-orientalis-agenda",
-        "name": "Museumpark Orientalis agenda",
-        "url": "https://www.museumparkorientalis.nl/activiteitenagenda/",
-        "region": "Heilig Landstichting",
+        "id": "musis-stadstheater-agenda",
+        "name": "Musis & Stadstheater agenda",
+        "url": "https://www.musisenstadstheater.nl/nl/agenda",
+        "region": "Arnhem",
         "mode": "fingerprint",
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
-        "id": "natuurmonumenten-agenda",
-        "name": "Natuurmonumenten agenda",
-        "url": "https://www.natuurmonumenten.nl/agenda",
-        "region": "Regio",
+        "id": "nijmegen-outdoor",
+        "name": "Nijmegen Outdoor",
+        "url": "https://nijmegenoutdoor.nl/",
+        "region": "Dichtbij (0-10 km)",
         "mode": "fingerprint",
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
+      },
+      {
+        "id": "olround-nijmegen",
+        "name": "Olround Nijmegen",
+        "url": "https://www.olroundnijmegen.nl/",
+        "region": "Dichtbij (0-10 km)",
+        "mode": "fingerprint",
+        "newItemCount": 0,
+        "itemCount": 0,
+        "pageChanged": true,
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "ouwehands-dierenpark",
@@ -6869,7 +6946,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "planet-awesome",
@@ -6880,7 +6957,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "pretpark-tivoli",
@@ -6891,7 +6968,18 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
+      },
+      {
+        "id": "rox-escape-nijmegen",
+        "name": "ROX Escape Nijmegen",
+        "url": "https://roxescape.nl/",
+        "region": "Dichtbij (0-10 km)",
+        "mode": "fingerprint",
+        "newItemCount": 0,
+        "itemCount": 0,
+        "pageChanged": true,
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "rozet-agenda",
@@ -6902,7 +6990,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "staatsbosbeheer-activiteiten",
@@ -6913,18 +7001,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
-      },
-      {
-        "id": "sup-surf-nijmegen",
-        "name": "SUP & SURF Nijmegen",
-        "url": "https://supensurf-nijmegen.nl/",
-        "region": "Dichtbij (0-10 km)",
-        "mode": "fingerprint",
-        "newItemCount": 0,
-        "itemCount": 0,
-        "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "visit-arnhem-events",
@@ -6935,7 +7012,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "visit-arnhem-zomertips",
@@ -6946,7 +7023,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "visit-nijmegen-events",
@@ -6957,7 +7034,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "visit-nijmegen-zomertips",
@@ -6968,7 +7045,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "vue-nijmegen",
@@ -6979,7 +7056,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "watermuseum-activiteiten",
@@ -6990,7 +7067,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "you-jump-nijmegen",
@@ -7001,7 +7078,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       },
       {
         "id": "zooparc-overloon",
@@ -7012,7 +7089,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-18T18:16:46.230Z"
+        "lastCheckedAt": "2026-12-21T15:57:41.437Z"
       }
     ]
   }
