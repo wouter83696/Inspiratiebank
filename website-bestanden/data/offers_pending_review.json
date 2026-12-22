@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T15:57:41.437Z",
+  "generatedAt": "2026-12-22T14:28:56.343Z",
   "summary": {
     "sourcesChecked": 40,
-    "sourcesWithChanges": 32,
-    "newItems": 26
+    "sourcesWithChanges": 30,
+    "newItems": 17
   },
   "sources": [
     {
@@ -15,7 +15,7 @@
       "note": "Concrete zomeractiviteiten die vaak goed passen in het weekoverzicht.",
       "status": "ok",
       "fingerprint": "4773c48047dffbc6941aedd176db235866bacaf4aa114c87afa024c43a8608a1",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
       "lastChangedAt": "2026-12-09T21:31:19.807Z",
       "pageChanged": false,
       "itemCount": 0,
@@ -29,9 +29,9 @@
       "mode": "fingerprint",
       "note": "Dagelijkse paginacontrole op wijzigingen in de openbare uitagenda.",
       "status": "ok",
-      "fingerprint": "0666f7373f6707d810f535e52378732ae884f5ac1c6e6430abcb19572a22b56e",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "bd40ff76e745430db60eefdf957549004f3777aaa018307e458977fe01d43a4c",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -44,9 +44,9 @@
       "mode": "fingerprint",
       "note": "Dagelijkse paginacontrole op wijzigingen in de openbare agenda.",
       "status": "ok",
-      "fingerprint": "1af4946634ddcb2f944013cecc484bf99aadf4a33540092f00fe787079c5cf16",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "71d3b8056d133948b91fe7f1fedba0f18cf9e581fda3d52cb938fcae32009d0f",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -60,7 +60,7 @@
       "note": "Controle op veranderingen in de gemeentelijke evenementenkalender.",
       "status": "ok",
       "fingerprint": "f1f7e77e62839f7aac66188c564224fb7a7af7b2e13627cc1408213d45e1f394",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
       "lastChangedAt": "2026-12-09T21:31:19.807Z",
       "pageChanged": false,
       "itemCount": 0,
@@ -73,13 +73,14 @@
       "region": "Beuningen",
       "mode": "agenda-beuningen",
       "note": "Concrete jongerenactiviteiten en laagdrempelige lokale agenda-items vanaf week 30 via Beuningen Samen.",
-      "status": "ok",
+      "status": "error",
       "fingerprint": "1703556bf75f54014a2ad58d95d087a79fef2300baac7e7165478b8ab67f6863",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
       "lastChangedAt": "2026-12-21T15:57:41.437Z",
-      "pageChanged": true,
-      "itemCount": 32,
-      "newItemCount": 17
+      "pageChanged": false,
+      "itemCount": 414,
+      "newItemCount": 0,
+      "error": "HTTP 503 voor https://beuningensamen.nl/agenda?date_from=21-12-2026&leeftijd_beuningensamen%5B%5D=1886"
     },
     {
       "id": "beuningen-events",
@@ -89,9 +90,9 @@
       "mode": "fingerprint",
       "note": "Controle op veranderingen in de gemeentelijke verwijspagina richting Beuningen Samen.",
       "status": "ok",
-      "fingerprint": "deeba1a956903bf220213174db30a742b677caa1212abb58837e7626781ffbd6",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "1790721c5283850490090b033fb823c780c7f87f39c6edab25b6b132422b247b",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -104,9 +105,9 @@
       "mode": "fingerprint",
       "note": "Controle op veranderingen in de openbare UITagenda voor Arnhem en omgeving.",
       "status": "ok",
-      "fingerprint": "eacfca36e5796b378526f651c9d9568289c2a887bf83e3b38a46401a2e897d85",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "4e852fe02645eaff073878a63b96af35a78d088c660643185fa4665a537ec081",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -119,9 +120,9 @@
       "mode": "fingerprint",
       "note": "Controle op zomertips, festivals, musea, routes en daguitjes in de regio.",
       "status": "ok",
-      "fingerprint": "07c4f2ac87c0939641a24ab67bcebc29b88937c5557571e87cdfd7a5081d142b",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "95313931487960fb2b44b8d67d5a2815cff94d10a2d39715489c6e06ffad2fa2",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -134,9 +135,9 @@
       "mode": "fingerprint",
       "note": "Controle op zomertips, routes, festivals en daguitjes rondom Arnhem.",
       "status": "ok",
-      "fingerprint": "7e3e4d77f444ffc85b9acc1059b60c8ff26e849739f474d623b73709b0b4a16d",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "a532ae778f81f8bb3ee3c33fe99b7c046040683572071f427daaba425bd62723",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -150,9 +151,9 @@
       "note": "Controle op actuele weektips en nieuwe aanraders in Nijmegen.",
       "status": "ok",
       "fingerprint": "c4d5cdf92beb3ad93983e02c59e4b9102ee03000f5a8d20d44b2f32a21021c43",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
       "lastChangedAt": "2026-12-21T15:57:41.437Z",
-      "pageChanged": true,
+      "pageChanged": false,
       "itemCount": 0,
       "newItemCount": 0
     },
@@ -165,9 +166,9 @@
       "note": "Controle op festivals en prikkelende opties in Nijmegen.",
       "status": "ok",
       "fingerprint": "b75367baa40a27ff7df1145b1affc2c093ac4d197e5af2a521f687cf41dc24b4",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
       "lastChangedAt": "2026-12-21T15:57:41.437Z",
-      "pageChanged": true,
+      "pageChanged": false,
       "itemCount": 0,
       "newItemCount": 0
     },
@@ -179,9 +180,9 @@
       "mode": "fingerprint",
       "note": "Controle op film, cultuur, expo en programmawijzigingen bij LUX.",
       "status": "ok",
-      "fingerprint": "6a4d88a01601f132f062c8b9f252e0cece571dfd6254c6a68db477d7eea7c071",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "c336979e735626b429bab0c73347a81488a83d2c31f18e941670814be725dcce",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -194,9 +195,9 @@
       "mode": "fingerprint",
       "note": "Controle op films, specials en openluchtfilm-aanbod in Arnhem.",
       "status": "ok",
-      "fingerprint": "f8b30d7f6c240ed8ea9bcd99c00e947822bcac8d805926641adb756c25e42ca6",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "1459fe4b744ab1f19300dbc2019fe871170e276a92af572e28fb67c14ab7c612",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -209,9 +210,9 @@
       "mode": "fingerprint",
       "note": "Controle op exposities, bijeenkomsten en activiteiten bij Rozet.",
       "status": "ok",
-      "fingerprint": "725e0ab90ec4c19663c5c9b2d5294dae31fd6bd622cfc2e8da6e9a121b551441",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "ed189dc79da9573e3dee273194b32340675faf2ff79d93be8fdb7485ad1084f4",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -224,9 +225,9 @@
       "mode": "fingerprint",
       "note": "Controle op podium, muziek en voorstellingen in Arnhem.",
       "status": "ok",
-      "fingerprint": "51a3db1b43fdf4793a2f4fb5e53c2bfb917ea380ede60097278c25ecc5bd00f6",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "ebb8630418830b27827049e185fa05576dd53f226aacc59245e4f0ab1af82a92",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -238,14 +239,13 @@
       "region": "Regio",
       "mode": "fingerprint",
       "note": "Controle op excursies, routes en natuuractiviteiten.",
-      "status": "error",
-      "fingerprint": "632fc615fddc9514147a6039ab294415cf99f8d7a8124bcfff355f057eca4e69",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-18T18:16:46.230Z",
-      "pageChanged": false,
+      "status": "ok",
+      "fingerprint": "97bccc3ae37d317c8810ec783e2d81f7a0d3e1624469b9dbc1668b14800f463a",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
+      "pageChanged": true,
       "itemCount": 0,
-      "newItemCount": 0,
-      "error": "HTTP 502 voor https://www.natuurmonumenten.nl/agenda"
+      "newItemCount": 0
     },
     {
       "id": "staatsbosbeheer-activiteiten",
@@ -255,9 +255,9 @@
       "mode": "fingerprint",
       "note": "Controle op natuuractiviteiten en excursies.",
       "status": "ok",
-      "fingerprint": "2eea200deb8cfbc529355bbf46d7c2a2abac66e7ba6adcdd63a0ccf138972d7b",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "b7e2783745a051e8d2e3bf1b9bb2267749cee79f251ae54e67d98fd2e6354a81",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -271,7 +271,7 @@
       "note": "Controle op extra activiteiten naast het museumbezoek.",
       "status": "ok",
       "fingerprint": "12129d26b567c831d0fb86db729b6954325dfc9b347680018cb17f611a3d58a5",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
       "lastChangedAt": "2026-12-08T18:56:26.292Z",
       "pageChanged": false,
       "itemCount": 0,
@@ -284,14 +284,13 @@
       "region": "Heilig Landstichting",
       "mode": "fingerprint",
       "note": "Controle op activiteiten in het museumpark.",
-      "status": "error",
-      "fingerprint": "bb2c71b0467e71681de6fd77a06c6b19183d1e5f2ea5f96fad5040e77039b5db",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-18T18:16:46.230Z",
-      "pageChanged": false,
+      "status": "ok",
+      "fingerprint": "70d6edc8d9a32889f1d703f77242b74ebc9e3e72e0a0b8ad188beae7d370af95",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
+      "pageChanged": true,
       "itemCount": 0,
-      "newItemCount": 0,
-      "error": "fetch failed"
+      "newItemCount": 0
     },
     {
       "id": "debastei-agenda",
@@ -301,9 +300,9 @@
       "mode": "fingerprint",
       "note": "Controle op activiteiten rond natuur, geschiedenis en de Waal.",
       "status": "ok",
-      "fingerprint": "824379b46b6d8370e5f1ee85de310ca7431fff1bb564d06ec14d1d9e744e5f0b",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "16ed960be19aa5ad1a213fa8547419331dcf72f02ae62e5d581ed4cc1dd73e70",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -315,13 +314,14 @@
       "region": "Arnhem",
       "mode": "fingerprint",
       "note": "Controle op wateractiviteiten, routes en extra museumaanbod.",
-      "status": "ok",
+      "status": "error",
       "fingerprint": "537999eed806e37a4beca4b65aef1a79d3196160478c665d7e4e3d444f6a8c8a",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
       "lastChangedAt": "2026-12-21T15:57:41.437Z",
-      "pageChanged": true,
+      "pageChanged": false,
       "itemCount": 0,
-      "newItemCount": 0
+      "newItemCount": 0,
+      "error": "fetch failed"
     },
     {
       "id": "planet-awesome",
@@ -331,9 +331,9 @@
       "mode": "fingerprint",
       "note": "Controle op activiteiten, openingstijden en acties voor karten, lasergamen, bowling, arcade en glowgolf.",
       "status": "ok",
-      "fingerprint": "aaef7de3359081415c8ccddd317667d7eda366481f4814e2ddefa0a4ae7ab6bb",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "0219830a0fee4df0c2b87396b7b937c96108f59cf809213992ecb9cdab2db4e9",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -346,9 +346,9 @@
       "mode": "fingerprint",
       "note": "Controle op bowlen, Prison Island en openingstijden.",
       "status": "ok",
-      "fingerprint": "8bd0648e422e0bd0a9787f102209d5361a862f0f8c7ccb984c0e9d161282325a",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "1eaca587cd8f80ec612f80d5f46ce5b4bcf327e6ec3870615bfd45e1531da0d9",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -362,7 +362,7 @@
       "note": "Controle op filmprogramma, Pathe Games en X-Cube.",
       "status": "error",
       "fingerprint": null,
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
       "lastChangedAt": null,
       "pageChanged": false,
       "itemCount": 0,
@@ -377,9 +377,9 @@
       "mode": "fingerprint",
       "note": "Controle op het actuele filmprogramma in Nijmegen.",
       "status": "ok",
-      "fingerprint": "f2751597f77d58ee545fdb1c975602765228cf204624dc88beba30cff0cc4118",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "dd0a5d99502f8cfa704e4d531322d4d3d375089fdb6012548f57fd8885ab89b4",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -393,7 +393,7 @@
       "note": "Controle op paintball, airsoft, klimpark en andere outdooractiviteiten.",
       "status": "error",
       "fingerprint": "b728c467dd84cee957251e4fd6d38fdad84f44b6de3fa75aee48227e05436e74",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
       "lastChangedAt": "2026-09-30T07:58:27.039Z",
       "pageChanged": false,
       "itemCount": 0,
@@ -408,9 +408,9 @@
       "mode": "fingerprint",
       "note": "Controle op openingstijden, introducties en boulderaanbod.",
       "status": "ok",
-      "fingerprint": "ebf602e3d2182a69299c6e7cbfab45a240c3948dbbec26138826650e2f3e6cbf",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "bb582d5549ee5e8a17d291731054a113751cfa4483ff1dc10a0024fd5f8ec426",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -424,9 +424,9 @@
       "note": "Controle op arcadeaanbod, openingstijden en acties.",
       "status": "ok",
       "fingerprint": "a083f3295f8347ceb6b5590fe6684d4778e840eee74b69efa0263fc83c3d3af6",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
       "lastChangedAt": "2026-12-21T15:57:41.437Z",
-      "pageChanged": true,
+      "pageChanged": false,
       "itemCount": 0,
       "newItemCount": 0
     },
@@ -438,9 +438,9 @@
       "mode": "fingerprint",
       "note": "Controle op zomerse openingstijden en attractie-informatie.",
       "status": "ok",
-      "fingerprint": "fc45bdd9299a39e9a9324f38a1f85d63f947ef92149da3b9f119c92aba385e74",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "009742f811df205b958aabd90d9ee7c49f0e54b9bc57850914af8baefc06ba40",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -453,9 +453,9 @@
       "mode": "fingerprint",
       "note": "Controle op skiën, snowboarden, tuben en andere outdooractiviteiten.",
       "status": "ok",
-      "fingerprint": "e4db5739ba605ff933ce904847bc353d91c28105b19a6eb33c8815f3694e8900",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "14ce7fa90d6a08005c27ae18b7c3c5bca1c0a9b81ba6649406c24b449684e993",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -468,9 +468,9 @@
       "mode": "fingerprint",
       "note": "Controle op jumpactiviteiten, openingstijden en reserveringsmogelijkheden.",
       "status": "ok",
-      "fingerprint": "a0b575f1c43533cc7b76efd79f1942aed5b0dc09c5a08b867f4eaa53083788d7",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "a17e52df20afca777854cc0d4383d2535e582a9d42fb5faa32acdbb0ede3a6bc",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -483,9 +483,9 @@
       "mode": "fingerprint",
       "note": "Controle op escaperooms, Escape Arena en reserveringsmogelijkheden.",
       "status": "ok",
-      "fingerprint": "c1e84b39707845a18d78573612a7d430aebcc0af3249d36664693db5165003e8",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "9ef8bed8d89d22b824e615731c5af0e9a068d86be149a14005b24ed6c703c9e8",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -498,9 +498,9 @@
       "mode": "fingerprint",
       "note": "Controle op het actuele escaperoomaanbod op NYMA.",
       "status": "ok",
-      "fingerprint": "2fcea78526c6c1de4b188aa222e9615c8a13827a6366300ae76fab52ba6b9607",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "ea49ce9b342ee32a8f10b23ab58e589ab4be10bcc6191549ea9b728a2efe7b17",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -513,9 +513,9 @@
       "mode": "fingerprint",
       "note": "Controle op stadsspellen en actieve groepsuitjes.",
       "status": "ok",
-      "fingerprint": "d0ca1d82c3eafb541de5e72562ac2c92dde36b369a235de444813d4db6fe58b4",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "5ae75ff55e3b325cd2880ca351f5cee7d6926763012e744491787deb21234726",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -527,14 +527,13 @@
       "region": "Dichtbij (0-10 km)",
       "mode": "fingerprint",
       "note": "Controle op suppen, watersport en reserveringsmogelijkheden.",
-      "status": "error",
-      "fingerprint": "caff266fc50bdabde07b54dec7e11001f7195af95e3f7c6a041ceee60146017d",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-18T18:16:46.230Z",
-      "pageChanged": false,
+      "status": "ok",
+      "fingerprint": "906a049dd8ee3a1cb4c357c0a0c4bffc30bb4f2d513912e03cb7adb57f78bbfa",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
+      "pageChanged": true,
       "itemCount": 0,
-      "newItemCount": 0,
-      "error": "fetch failed"
+      "newItemCount": 0
     },
     {
       "id": "ouwehands-dierenpark",
@@ -544,9 +543,9 @@
       "mode": "fingerprint",
       "note": "Controle op openingstijden en bijzonder programma voor een bewust uitje wat verder weg.",
       "status": "ok",
-      "fingerprint": "2ef43acce79de008a000143cd068a6f9e0cb658f49029aba1f35d98d1751a47f",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "0318a5ad3962c74ee879dae08ac6182f6ee065c3294b3c3eb733095900b2a54b",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -559,9 +558,9 @@
       "mode": "fingerprint",
       "note": "Controle op strand, attracties, activiteiten en zomerse openingstijden.",
       "status": "ok",
-      "fingerprint": "e9180d1acedb7349a269b12f6ebbc3816bff8467ba8f9e1ac6082da7e3664a14",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "5d4ffb3657a4c1721d241757abd362990d71401fedc8dc0640de8a1aa07d2884",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -574,9 +573,9 @@
       "mode": "fingerprint",
       "note": "Controle op openingstijden en activiteiten voor een uitje wat verder weg.",
       "status": "ok",
-      "fingerprint": "10e7dcadc6382136e6fffdd01d29ab05d1022e56831a56f4d27a2474b8b1d78e",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "814c18be7e1e7df60102e231fbf4e144eb1153a0ab0c90f0df630b0475fb8661",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 0,
       "newItemCount": 0
@@ -589,12 +588,12 @@
       "mode": "agenda-events",
       "note": "Concrete kandidaten uit de actuele zesweekse vooruitblik.",
       "status": "ok",
-      "fingerprint": "15afb17190df37f629c49cbedb14e2934eb240d44ecc1d86ea3a638f02f160ba",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "bc19323d0a22570f013856e6aeb38b440cea0c8004c70be505cca3d7af49a792",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 152,
-      "newItemCount": 1
+      "newItemCount": 0
     },
     {
       "id": "land-van-cuijk-2027-01",
@@ -604,12 +603,12 @@
       "mode": "agenda-events",
       "note": "Concrete kandidaten uit de actuele zesweekse vooruitblik.",
       "status": "ok",
-      "fingerprint": "48ea20cd99ad18b6c597d34803913453881a88d83c78a35c07c52c1e24ca283f",
-      "lastCheckedAt": "2026-12-21T15:57:41.437Z",
-      "lastChangedAt": "2026-12-21T15:57:41.437Z",
+      "fingerprint": "1e633bd7895587a0bac398c9a02f184c3a6b47ce4229257e58f380dbd503c830",
+      "lastCheckedAt": "2026-12-22T14:28:56.343Z",
+      "lastChangedAt": "2026-12-22T14:28:56.343Z",
       "pageChanged": true,
       "itemCount": 68,
-      "newItemCount": 8
+      "newItemCount": 0
     }
   ],
   "items": [
@@ -627,7 +626,7 @@
       "note": "Met Vocalgroup Goldies en Hamonie Unitas et Fidelitas, beide uit Gennep",
       "status": "known",
       "firstSeenAt": "2026-11-25T17:30:17.822Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-97-die-zerstorung-der-stadt-emmerich-im-zweiten-weltkrieg-herkansing-woensdag-2-",
@@ -643,7 +642,7 @@
       "note": "Filmavond over bombardement op Emmerich van 7 oktober j.l. krijgt vervolg",
       "status": "known",
       "firstSeenAt": "2026-11-27T15:56:30.063Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-a-season-of-wonder-kerstconcert-in-milsbeekse-kerk-zaterdag-19-december-2026-mil",
@@ -659,7 +658,7 @@
       "note": "Door La Quatri, Faklaf, Four X One en een strijktrio",
       "status": "known",
       "firstSeenAt": "2026-11-16T16:16:00.933Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-a-tribute-to-john-denver-zaterdag-9-januari-2027-cuijk",
@@ -675,7 +674,7 @@
       "note": "Rocky Mountain High",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-abba-revival-happy-new-year-zaterdag-2-januari-2027-cuijk",
@@ -691,7 +690,7 @@
       "note": "Als het aan ABBA Revival ligt, worden de liedjes dan ook tot het einde der tijden gespeeld",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-adem-theaterbolwerk-punch-woensdag-6-januari-2027-cuijk",
@@ -707,7 +706,7 @@
       "note": "ADEM is niet een typisch theaterstuk. Het gaat over iemand met suïcidale gedachten – maar het is meer dan dat",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-adem-en-ijs-cirkel-dinsdag-1-december-2026-sint-agatha",
@@ -723,7 +722,7 @@
       "note": "Een bijzondere ervaring waarin adem, kou en bewustwording samenkomen",
       "status": "known",
       "firstSeenAt": "2026-11-12T15:30:03.907Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-adem-en-ijs-cirkel-dinsdag-5-januari-2027-sint-agatha",
@@ -739,7 +738,7 @@
       "note": "Een bijzondere ervaring waarin adem, kou en bewustwording samenkomen",
       "status": "known",
       "firstSeenAt": "2026-11-23T18:38:01.978Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-afterbeat-club-ska-energie-en-feest-in-de-lambertuskerk-donderdag-7-januari-2027",
@@ -755,7 +754,7 @@
       "note": "Verwacht een avond vol opzwepende ska, herkenbare hits, Britse humor en dansen",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-al-het-blauw-van-de-hemel-dinsdag-8-december-2026-cuijk",
@@ -771,7 +770,7 @@
       "note": "Met Buddy Vedder & Shelley Bos",
       "status": "known",
       "firstSeenAt": "2026-11-25T17:30:17.822Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-alice-in-wonderland-8-zondag-6-december-2026-cuijk",
@@ -787,7 +786,7 @@
       "note": "De Toneelmakerij & DOX",
       "status": "known",
       "firstSeenAt": "2026-11-25T17:30:17.822Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-andries-tunru-stefan-hendrikx-woensdag-23-december-2026-cuijk",
@@ -803,7 +802,7 @@
       "note": "De nogal hyperbijzondere Cuijkse Oudejaars-improvisatie-extravaganza 2026",
       "status": "known",
       "firstSeenAt": "2026-12-02T03:20:22.247Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-autunno-achter-grijze-wolken-schijnt-de-zon-zondag-13-december-2026-cuijk",
@@ -819,7 +818,7 @@
       "note": "Laat je meevoeren op de klanken van muziek uit alle windstreken en tijden tijden",
       "status": "known",
       "firstSeenAt": "2026-11-23T18:38:01.978Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-berit-companjen-zei-ik-dat-hardop-donderdag-21-januari-2027-cuijk",
@@ -835,7 +834,7 @@
       "note": "Nu gaat ze solo het land in met haar scherpe observaties en innemende persoonlijkheid",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-bernadette-schampers-exposeert-in-het-pakhuis-in-cuijk-zaterdag-12-december-2026",
@@ -851,7 +850,7 @@
       "note": "DET ART, schilderijen en keramiek van Bernadette Schampers",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-bernadette-schampers-exposeert-in-het-pakhuis-in-cuijk-zondag-13-december-2026-c",
@@ -867,7 +866,7 @@
       "note": "DET ART, schilderijen en keramiek van Bernadette Schampers",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-bettina-holwerda-laat-maar-donderdag-28-januari-2027-cuijk",
@@ -883,7 +882,7 @@
       "note": "‘Laat Maar’ is een warme, muzikale en bevrijdende avond waarin je jezelf gegarandeerd herkent",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-bijeenkomst-borstkanker-in-contact-met-lotgenoten-woensdag-9-december-2026-beuge",
@@ -899,7 +898,7 @@
       "note": "Tijdens de bijeenkomst gaat het vooral om het contact met lotgenoten",
       "status": "known",
       "firstSeenAt": "2026-11-06T14:29:40.043Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-bosco-jazz-pop-orchestra-zaterdag-19-december-2026-cuijk",
@@ -915,7 +914,7 @@
       "note": "Swing Extravaganza",
       "status": "known",
       "firstSeenAt": "2026-12-02T03:20:22.247Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-bus-whisky-zaterdag-9-januari-2027-mill",
@@ -931,7 +930,23 @@
       "note": "interactieve theatershow, reis door whiskyland",
       "status": "known",
       "firstSeenAt": "2026-11-23T18:38:01.978Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
+    },
+    {
+      "id": "land-van-cuijk-2027-01-carnavalslezing-tradities-in-beweging-dinsdag-12-januari-2027-gennep",
+      "title": "Carnavalslezing: tradities in beweging",
+      "sourceId": "land-van-cuijk-2027-01",
+      "source": "Land van Cuijk Uitagenda 01-2027",
+      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Gennep/2027-01-12/carnavalslezing-tradities-in-beweging/",
+      "region": "Land van Cuijk",
+      "place": "Gennep",
+      "dateLabel": "dinsdag 12 januari 2027",
+      "timeLabel": "19.30 uur",
+      "reviewStatus": "pending",
+      "note": "Op 12 januari 2027 vertelt Sjaak Kroon over de geschiedenis van carnaval",
+      "status": "known",
+      "firstSeenAt": "2026-12-21T15:57:41.437Z",
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-charl-zingt-shaffy-donderdag-3-december-2026-cuijk",
@@ -947,7 +962,7 @@
       "note": "Charl Delemarre en band",
       "status": "known",
       "firstSeenAt": "2026-11-24T18:06:28.243Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-chris-verlaan-ach-er-komen-geen-kindjes-van-vrijdag-4-december-2026-cuijk",
@@ -963,7 +978,7 @@
       "note": "Met veel ongemak en de nodige zelfspot deelt hij dit met het publiek",
       "status": "known",
       "firstSeenAt": "2026-11-25T17:30:17.822Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-christmas-at-nidum-zaterdag-12-december-2026-grave",
@@ -979,7 +994,7 @@
       "note": "Kom inspiratie opdoen in kerstsfeer",
       "status": "known",
       "firstSeenAt": "2026-11-30T19:37:59.194Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-christmas-at-nidum-zondag-13-december-2026-grave",
@@ -995,7 +1010,7 @@
       "note": "Kom inspiratie opdoen in kerstsfeer",
       "status": "known",
       "firstSeenAt": "2026-11-30T19:37:59.194Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-clay-chardonnay-maandag-21-december-2026-cuijk",
@@ -1011,7 +1026,7 @@
       "note": "Creatief aan de slag met ClayCafé! Kom keramiek beschilderen bij Évive",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-close-harmony-group-confetti-zondag-20-december-2026-holthees",
@@ -1027,7 +1042,23 @@
       "note": "Close Harmony Group Confetti brengt liedjes ten gehore met close-harmony-zang",
       "status": "known",
       "firstSeenAt": "2026-11-09T16:44:36.035Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
+    },
+    {
+      "id": "land-van-cuijk-2027-01-cozy-colouring-donderdag-28-januari-2027-gennep",
+      "title": "Cozy Colouring",
+      "sourceId": "land-van-cuijk-2027-01",
+      "source": "Land van Cuijk Uitagenda 01-2027",
+      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Gennep/2027-01-28/cozy-colouring/",
+      "region": "Land van Cuijk",
+      "place": "Gennep",
+      "dateLabel": "donderdag 28 januari 2027",
+      "timeLabel": "19.00 uur",
+      "reviewStatus": "pending",
+      "note": "Begin het nieuwe jaar goed met een rustgevend avondje cozy colouring",
+      "status": "known",
+      "firstSeenAt": "2026-12-21T15:57:41.437Z",
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-crazy-spring-woensdag-23-december-2026-overloon",
@@ -1043,7 +1074,7 @@
       "note": "Groot Springkussen Festijn",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-creeer-je-kerstdecoratie-met-wilgentenen-dinsdag-15-december-2026-sint-anthonis",
@@ -1059,7 +1090,7 @@
       "note": "Kerstworkshops 8 en 15 dec. \"Vlechten met wilgentenen",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-creeer-je-kerstdecoratie-met-wilgentenen-dinsdag-8-december-2026-sint-anthonis",
@@ -1075,7 +1106,7 @@
       "note": "Kerstworkshops 8 en 15 dec. \"Vlechten met wilgentenen",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-david-linszen-striptease-van-de-dood-donderdag-14-januari-2027-cuijk",
@@ -1091,7 +1122,7 @@
       "note": "Hij is vaste kracht bij Comedytrain, won alle prijzen op het Leids Cabaret Festival 2024, regisseerde de succesvoorstellingen van Daniël Arends en de Volkskrant",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-david-van-rosmalen-als-ik-jou-was-vrijdag-4-december-2026-boxmeer",
@@ -1107,7 +1138,7 @@
       "note": "Cabaret in het Weijertheater",
       "status": "known",
       "firstSeenAt": "2026-11-20T15:40:44.198Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-de-grote-jubileumshow-jandino-20-jaar-dinsdag-1-december-2026-cuijk",
@@ -1123,7 +1154,7 @@
       "note": "Jandino",
       "status": "known",
       "firstSeenAt": "2026-11-23T18:38:01.978Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-de-halt-open-zaterdag-2-januari-2027-holthees",
@@ -1139,7 +1170,7 @@
       "note": "Een gezellig darttoernooi met singles én koppels, voor iedereen",
       "status": "known",
       "firstSeenAt": "2026-11-23T18:38:01.978Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-de-kunstcommissie-van-het-pakhuis-in-cuijk-pakt-uit-zaterdag-19-december-2026-cu",
@@ -1155,7 +1186,7 @@
       "note": "Met eigenwerk, en werk van anderen met speciale herinneringen of gedachten",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-de-kunstcommissie-van-het-pakhuis-in-cuijk-pakt-uit-zondag-20-december-2026-cuij",
@@ -1171,7 +1202,7 @@
       "note": "Met eigenwerk, en werk van anderen met speciale herinneringen of gedachten",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-de-niemanders-cafe-habibi-donderdag-24-december-2026-cuijk",
@@ -1187,7 +1218,7 @@
       "note": "Van Arabische floorkillers naar opera en altijd met een flink portie soul, gospel en alternatieve rock",
       "status": "known",
       "firstSeenAt": "2026-12-02T03:20:22.247Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-de-nog-grotere-slijmmusical-6-dinsdag-29-december-2026-cuijk",
@@ -1203,7 +1234,7 @@
       "note": "Matheu Hinzen, Anique Dreamon e.a",
       "status": "known",
       "firstSeenAt": "2026-12-02T03:20:22.247Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-de-notenkraker-donderdag-7-januari-2027-cuijk",
@@ -1219,7 +1250,7 @@
       "note": "Staatsopera Bulgarije Stara Zagora",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-de-notenkraker-in-concert-zaterdag-12-december-2026-grave",
@@ -1235,7 +1266,7 @@
       "note": "Op 12 december is de uitvoering van de Notenkraker in het Merletcollege Grave",
       "status": "known",
       "firstSeenAt": "2026-11-30T19:37:59.194Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-de-verleiders-zaterdag-5-december-2026-cuijk",
@@ -1251,7 +1282,7 @@
       "note": "Zoek Dekking! - over pensioenen en verzekeringen",
       "status": "known",
       "firstSeenAt": "2026-11-25T17:30:17.822Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-dinerconcert-harmonie-stad-grave-zaterdag-16-januari-2027-grave",
@@ -1267,7 +1298,7 @@
       "note": "Een muzikaal dinerconcert met Harmonie Stad Grave en zanggroep Babbels",
       "status": "known",
       "firstSeenAt": "2026-11-23T18:38:01.978Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-dinerconcert-harmonie-stad-grave-zondag-17-januari-2027-grave",
@@ -1283,7 +1314,7 @@
       "note": "Een muzikaal dinerconcert met Harmonie Stad Grave en zanggroep Babbels",
       "status": "known",
       "firstSeenAt": "2026-11-23T18:38:01.978Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-donna-s-hot-stuff-zondag-20-december-2026-cuijk",
@@ -1299,7 +1330,7 @@
       "note": "A Tribute to The Queen of Disco",
       "status": "known",
       "firstSeenAt": "2026-12-02T03:20:22.247Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-een-vollemaanwandeling-op-landgoed-tongelaar-vrijdag-22-januari-2027-beers",
@@ -1315,7 +1346,7 @@
       "note": "Avondwandeling in de Wolfsmaan en supermaan, de maan is dan dichter bij de aarde",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-een-warm-winteravontuur-met-pim-pom-kindervoorstelling-zondag-27-december-2026-b",
@@ -1331,7 +1362,7 @@
       "note": "Kinderen gratis toegang",
       "status": "known",
       "firstSeenAt": "2026-11-20T15:40:44.198Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-een-winterwandeling-over-de-landgoederen-van-beers-zondag-3-januari-2027-beers",
@@ -1347,7 +1378,7 @@
       "note": "De Barendonk, Ossenbroek en de Hiersenhof met gidsen van IVN de Groene Overlaat Cuijk",
       "status": "known",
       "firstSeenAt": "2026-11-23T18:38:01.978Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-engelenavond-met-marielle-beks-maandag-14-december-2026-overloon",
@@ -1363,7 +1394,7 @@
       "note": "Engelen zijn er voor iedereen, dus ook voor jou",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-epica-25th-anniversary-try-out-show-woensdag-27-januari-2027-cuijk",
@@ -1379,7 +1410,7 @@
       "note": "Een zeldzame gelegenheid om Epica te zien spelen in een intieme sfeer",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-esther-van-der-voort-mama-is-boos-dinsdag-15-december-2026-cuijk",
@@ -1395,7 +1426,7 @@
       "note": "Haar debuutvoorstelling zit vol herkenbare situaties en hilarische anekdotes",
       "status": "known",
       "firstSeenAt": "2026-11-27T15:56:30.063Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-esther-van-der-voort-mama-is-boos-dinsdag-5-januari-2027-cuijk",
@@ -1411,7 +1442,7 @@
       "note": "Haar debuutvoorstelling zit vol herkenbare situaties en hilarische anekdotes",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-expositie-meer-dan-een-portret-zaterdag-30-januari-2027-cuijk",
@@ -1427,7 +1458,7 @@
       "note": "Kunstenares Anke van Raaij uit Overloon exposeert haar vrouwenportretten",
       "status": "known",
       "firstSeenAt": "2026-11-23T18:38:01.978Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-expositie-meer-dan-een-portret-zondag-31-januari-2027-cuijk",
@@ -1443,7 +1474,7 @@
       "note": "Kunstenares Anke van Raaij uit Overloon exposeert haar vrouwenportretten",
       "status": "known",
       "firstSeenAt": "2026-11-23T18:38:01.978Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-familieopstellingen-begeleid-door-peggy-wismans-en-kjell-emonts-vrijdag-11-decem",
@@ -1459,7 +1490,7 @@
       "note": "Een dag vol inzicht en thuiskomen in jezelf",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-festival-of-nine-lessons-carols-zondag-20-december-2026-grave",
@@ -1475,7 +1506,7 @@
       "note": "Plechtigheid met afwisseling korte verhalen (lessons) en koor- en samenzang",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-fien-teun-2-het-wonderlijke-winterfeest-zondag-3-januari-2027-cuijk",
@@ -1491,7 +1522,7 @@
       "note": "Op de avond van het feest zien ze een vallende ster en mogen ze een wens doen. Zou die uitkomen",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-film-avond-woensdag-2-december-2026-mill",
@@ -1507,7 +1538,7 @@
       "note": "Engelstalige familie drama / Nederlands ondertiteld",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-a-little-gray-wolf-will-come-woensdag-20-januari-2027-velp",
@@ -1523,7 +1554,7 @@
       "note": "Tussen propaganda en waarheid wordt een familieband op de proef gesteld",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-a-little-gray-wolf-will-come-zaterdag-16-januari-2027-velp",
@@ -1539,7 +1570,7 @@
       "note": "Tussen propaganda en waarheid wordt een familieband op de proef gesteld",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-amelie-25th-anniversary-maandag-4-januari-2027-velp",
@@ -1555,7 +1586,7 @@
       "note": "Met kleine gebaren raakt Amélie grote harten, ook dat van haarzelf",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-behemoth-maandag-18-januari-2027-velp",
@@ -1571,7 +1602,7 @@
       "note": "Alex zoekt verzoening met zijn verleden en hoop op nieuwe liefde",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-behemoth-vrijdag-15-januari-2027-velp",
@@ -1587,7 +1618,7 @@
       "note": "Alex zoekt verzoening met zijn verleden en hoop op nieuwe liefde",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-digger-woensdag-23-december-2026-velp",
@@ -1603,7 +1634,7 @@
       "note": "Tom Cruise speelt een miljardair die redder én veroorzaker van de crisis is",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-digger-zaterdag-19-december-2026-velp",
@@ -1619,7 +1650,7 @@
       "note": "Tom Cruise speelt een miljardair die redder én veroorzaker van de crisis is",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-disney-s-hexed-nl-maandag-28-december-2026-velp",
@@ -1635,7 +1666,7 @@
       "note": "Disney-avontuur vol magie, humor en familiegeheimen voor jong en oud",
       "status": "known",
       "firstSeenAt": "2026-11-06T14:29:40.043Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-disney-s-hexed-nl-woensdag-30-december-2026-velp",
@@ -1651,7 +1682,7 @@
       "note": "Disney-avontuur vol magie, humor en familiegeheimen voor jong en oud",
       "status": "known",
       "firstSeenAt": "2026-11-06T14:29:40.043Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-fausse-note-maandag-25-januari-2027-velp",
@@ -1667,7 +1698,7 @@
       "note": "Een onverwachte ontmoeting onthult een jarenlang verborgen geheim",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-fausse-note-vrijdag-22-januari-2027-velp",
@@ -1683,7 +1714,7 @@
       "note": "Een onverwachte ontmoeting onthult een jarenlang verborgen geheim",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-i-play-rocky-maandag-11-januari-2027-velp",
@@ -1699,7 +1730,7 @@
       "note": "Het ongelooflijke verhaal van de onbekende acteur die Rocky werd",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-i-play-rocky-vrijdag-8-januari-2027-velp",
@@ -1715,7 +1746,7 @@
       "note": "Het ongelooflijke verhaal van de onbekende acteur die Rocky werd",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-jubileumconcert-thompson-bridge-band-zondag-13-december-2026-velp",
@@ -1731,7 +1762,7 @@
       "note": "Thompson Bridge Band: jubileumconcert met eigen repertoire en kerstmuziek",
       "status": "known",
       "firstSeenAt": "2026-11-20T15:40:44.198Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-laatbloeier-woensdag-13-januari-2027-velp",
@@ -1747,7 +1778,7 @@
       "note": "Na een pijnlijke scheiding ontdekt Joke dat het leven opnieuw begint",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-laatbloeier-zaterdag-9-januari-2027-velp",
@@ -1763,7 +1794,7 @@
       "note": "Na een pijnlijke scheiding ontdekt Joke dat het leven opnieuw begint",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-porte-bagage-woensdag-16-december-2026-velp",
@@ -1779,7 +1810,7 @@
       "note": "Tijdens een roadtrip zien vader en dochter verleden en toekomst onder ogen",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-porte-bagage-zaterdag-12-december-2026-velp",
@@ -1795,7 +1826,7 @@
       "note": "Tijdens een roadtrip zien vader en dochter verleden en toekomst onder ogen",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-queen-at-sea-vrijdag-29-januari-2027-velp",
@@ -1811,7 +1842,7 @@
       "note": "Een aangrijpend familiedrama over zorg, liefde en eigen regie",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-sense-and-sensibility-zaterdag-30-januari-2027-velp",
@@ -1827,7 +1858,7 @@
       "note": "Een tijdloze Jane Austen-klassieker over liefde, verstand en gevoel",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-stand-up-comedy-zondag-17-januari-2027-velp",
@@ -1843,7 +1874,7 @@
       "note": "Vier comedians, één podium en een berg hilarische verhalen",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-streaming-opera-carmen-zondag-27-december-2026-velp",
@@ -1859,7 +1890,7 @@
       "note": "Lust, jaloezie en noodlot botsen in Bizets zinderende opera Carmen",
       "status": "known",
       "firstSeenAt": "2026-11-04T14:47:06.894Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-the-beloved-maandag-21-december-2026-velp",
@@ -1875,7 +1906,7 @@
       "note": "Emotioneel drama over familiebanden, schuld en een kans op verzoening",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-the-beloved-vrijdag-18-december-2026-velp",
@@ -1891,7 +1922,7 @@
       "note": "Emotioneel drama over familiebanden, schuld en een kans op verzoening",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-the-cycle-of-love-donderdag-14-januari-2027-velp",
@@ -1907,7 +1938,7 @@
       "note": "10.000 kilometer voor de liefde: een ongelooflijk waargebeurd avontuur",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-the-only-living-pickpocket-in-new-york-woensdag-27-januari-2027-v",
@@ -1923,7 +1954,7 @@
       "note": "Een ouderwetse zakkenroller neemt het op tegen een modern misdaadnetwerk",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-the-only-living-pickpocket-in-new-york-zaterdag-23-januari-2027-v",
@@ -1939,7 +1970,7 @@
       "note": "Een ouderwetse zakkenroller neemt het op tegen een modern misdaadnetwerk",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-theater-houtlicht-zondag-20-december-2026-velp",
@@ -1955,7 +1986,7 @@
       "note": "Muziektheater over dichter Jan Slauerhoff, zijn reizen, dromen en driften",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-truly-naked-woensdag-9-december-2026-velp",
@@ -1971,7 +2002,7 @@
       "note": "Alec zoekt tussen familiebanden en liefde naar een leven van hemzelf",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-truly-naked-zaterdag-5-december-2026-velp",
@@ -1987,7 +2018,7 @@
       "note": "Alec zoekt tussen familiebanden en liefde naar een leven van hemzelf",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-vier-minus-drei-maandag-7-december-2026-velp",
@@ -2003,7 +2034,7 @@
       "note": "Waargebeurd drama over verlies, veerkracht en het hervinden van levenszin",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-vier-minus-drei-vrijdag-4-december-2026-velp",
@@ -2019,7 +2050,7 @@
       "note": "Waargebeurd drama over verlies, veerkracht en het hervinden van levenszin",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-wicker-woensdag-2-december-2026-velp",
@@ -2035,7 +2066,7 @@
       "note": "Een onwaarschijnlijk liefdesverhaal zet een dorp volledig op stelten",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-wild-horse-nine-maandag-28-december-2026-velp",
@@ -2051,7 +2082,7 @@
       "note": "Een missie naar Paaseiland dwingt twee agenten hun verleden onder ogen te zien",
       "status": "known",
       "firstSeenAt": "2026-11-04T14:47:06.894Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-wild-horse-nine-woensdag-30-december-2026-velp",
@@ -2067,7 +2098,7 @@
       "note": "Een missie naar Paaseiland dwingt twee agenten hun verleden onder ogen te zien",
       "status": "known",
       "firstSeenAt": "2026-11-04T14:47:06.894Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-wildwood-woensdag-6-januari-2027-velp",
@@ -2083,7 +2114,7 @@
       "note": "Een ontvoering door kraaien voert Prue naar het gevaarlijke Wildwood",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-filmcafe-grave-wildwood-zaterdag-2-januari-2027-velp",
@@ -2099,7 +2130,7 @@
       "note": "Een ontvoering door kraaien voert Prue naar het gevaarlijke Wildwood",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-yellow-letters-maandag-14-december-2026-velp",
@@ -2115,7 +2146,7 @@
       "note": "Twee geliefden kiezen elk hun eigen weg onder toenemende politieke druk",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmcafe-grave-yellow-letters-vrijdag-11-december-2026-velp",
@@ -2131,7 +2162,7 @@
       "note": "Twee geliefden kiezen elk hun eigen weg onder toenemende politieke druk",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmhuis-i-swear-donderdag-3-december-2026-boxmeer",
@@ -2147,7 +2178,7 @@
       "note": "Filmhuis in het Weijertheater",
       "status": "known",
       "firstSeenAt": "2026-11-20T15:40:44.198Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-filmvertoning-orange-the-world-woensdag-2-december-2026-boxmeer",
@@ -2163,7 +2194,7 @@
       "note": "Sta stil bij de campagne tegen geweld tegen vrouwen en meisjes",
       "status": "known",
       "firstSeenAt": "2026-11-18T14:54:51.991Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-foam-clay-dierenspaarpot-knutselen-dinsdag-22-december-2026-cuijk",
@@ -2179,7 +2210,7 @@
       "note": "Welk winters diertje ga jij versieren met Foam Clay? Lees snel verder",
       "status": "known",
       "firstSeenAt": "2026-12-09T21:31:19.807Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-forces-sweethearts-jingle-all-the-way-vrijdag-18-december-2026-cuijk",
@@ -2195,7 +2226,7 @@
       "note": "‘Jingle all the way’ is een muzikaal kerstcadeau voor de koude, donkere dagen",
       "status": "known",
       "firstSeenAt": "2026-12-02T03:20:22.247Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-gerbrich-meijer-michel-xie-jong-klassiek-zondag-31-januari-2027-cuijk",
@@ -2211,7 +2242,7 @@
       "note": "Begin je zondag ontspannen met een klassiek concert",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-gewoon-nederpop-zondag-27-december-2026-mill",
@@ -2227,7 +2258,7 @@
       "note": "Gewoon De Dijk – Gewoon Doe Maar – Gewoon André",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-girls-on-fire-3-vrijdag-4-december-2026-cuijk",
@@ -2243,7 +2274,7 @@
       "note": "De ultieme ladiesnight",
       "status": "known",
       "firstSeenAt": "2026-11-24T18:06:28.243Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-gratis-poffertjes-op-de-laatste-koopzondag-van-het-jaar-zondag-27-december-2026-",
@@ -2276,7 +2307,7 @@
       "note": "Met scherpe liedjes en herkenbare verhalen",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-heropening-feel-fit-center-cuijk-zwembad-de-kwel-zaterdag-12-december-2026-cuijk",
@@ -2292,7 +2323,7 @@
       "note": "Opening na de grote renovatie. Demonstraties in het zwembad door verenigingen",
       "status": "known",
       "firstSeenAt": "2026-11-30T19:37:59.194Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-het-taalcafe-donderdag-24-december-2026-sociaal-cultureel-centrum-de-leghe-polde",
@@ -2324,7 +2355,7 @@
       "note": "Live in theater",
       "status": "known",
       "firstSeenAt": "2026-11-23T18:38:01.978Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-ijsjes-kerstbal-kerstbal-knutselen-dinsdag-15-december-2026-cuijk",
@@ -2340,7 +2371,7 @@
       "note": "Kom Bij van Jansen deze schattige kerstbal knutselen! Lees snel verder",
       "status": "known",
       "firstSeenAt": "2026-12-09T21:31:19.807Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-ijsjes-kerstbal-kerstbal-knutselen-dinsdag-22-december-2026-cuijk",
@@ -2356,7 +2387,7 @@
       "note": "Kom Bij van Jansen deze schattige kerstbal knutselen! Lees snel verder",
       "status": "known",
       "firstSeenAt": "2026-12-09T21:31:19.807Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-ijskristal-maken-vrijdag-18-december-2026-gennep",
@@ -2372,7 +2403,7 @@
       "note": "Luid samen de kerstvakantie in! Papieren ijskristal maken: voor alle leeftijden",
       "status": "known",
       "firstSeenAt": "2026-11-16T16:16:00.933Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-informatiepunt-digitale-overheid-ido-vrijdag-25-december-2026-bibliotheek-gelder",
@@ -2420,7 +2451,7 @@
       "note": "Wendy Frehé komt op 14 januari haar verhaal vertellen over moestuinieren",
       "status": "known",
       "firstSeenAt": "2026-11-25T17:30:17.822Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-ivn-cuijk-lezing-de-duizend-jaar-van-een-eik-woensdag-16-december-2026-beers",
@@ -2436,7 +2467,7 @@
       "note": "Door Jeroen Helmer, bekende illustrator en ecoloog",
       "status": "known",
       "firstSeenAt": "2026-11-16T16:16:00.933Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-jongerenactiviteiten-vrijdagavond-vrijdag-25-december-2026-jeugd-activiteiten-ce",
@@ -2484,7 +2515,7 @@
       "note": "Ze zijn lekker onderweg, voorbereid op alles, dus wat kan er misgaan",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-jubileum-prinsen-receptie-cv-de-spurriebuuken-66-jaar-zondag-13-december-2026-op",
@@ -2500,7 +2531,7 @@
       "note": "Feestelijke receptie ter ere van het 66 jarig bestaan van CV De Spurriebuuken",
       "status": "known",
       "firstSeenAt": "2026-12-02T03:20:22.247Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-jubileum-jeugdreceptie-fancy-fair-cv-de-spurriebuuken-zaterdag-12-december-2026-",
@@ -2516,7 +2547,7 @@
       "note": "Speciale jubileum jeugdreceptie 66 jaar CV De Spurriebuuken",
       "status": "known",
       "firstSeenAt": "2026-12-02T03:20:22.247Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-jubileumpronkzitting-cv-de-spurriebuuken-vrijdag-11-december-2026-oploo",
@@ -2532,7 +2563,7 @@
       "note": "Jubileumpronkzitting in de grote feesttent tijdens het 66 jarig jubileumweekend",
       "status": "known",
       "firstSeenAt": "2026-11-06T14:29:40.043Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kamagurka-op-zekere-dag-zaterdag-12-december-2026-boxmeer",
@@ -2548,7 +2579,7 @@
       "note": "Unieke performance met live drawing",
       "status": "known",
       "firstSeenAt": "2026-11-20T15:40:44.198Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerst-begint-met-juvia-in-lambertuskerk-beers-donderdag-24-december-2026-beers",
@@ -2564,7 +2595,7 @@
       "note": "Popkoor Juvia zal Kerst inluiden met een Kerstconcert",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerst-door-de-eeuwen-heen-zaterdag-19-december-2026-grave",
@@ -2580,7 +2611,7 @@
       "note": "Cantate Deo brengt kerstmuziek in de Bagijnenkerk",
       "status": "known",
       "firstSeenAt": "2026-11-20T15:40:44.198Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerst-fotosessie-bij-kunstschat-zaterdag-12-december-2026-gennep",
@@ -2596,7 +2627,7 @@
       "note": "Fotosessie in kerstsfeer bij kunstschat",
       "status": "known",
       "firstSeenAt": "2026-12-02T03:20:22.247Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerst-koopzondag-gennep-zondag-20-december-2026-gennep",
@@ -2612,7 +2643,7 @@
       "note": "Kom lekker in kerstsfeer bij de gezellige Kerst Koopzondag in Gennep",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerst-met-kwf-in-lambertuskerk-beers-zondag-13-december-2026-beers",
@@ -2628,7 +2659,7 @@
       "note": "KWF Land van Cuijk organiseert een gezellige Kerstactiviteit in de Lambertuskerk",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerst-muziekbingo-in-de-lambertuskerk-beers-zaterdag-19-december-2026-beers",
@@ -2644,7 +2675,7 @@
       "note": "Geen standaard kerstborrel, ga dit jaar voor de Muziekbingo in de Lambertuskerk",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerst-om-door-een-ringetje-te-halen-vrijdag-11-december-2026-groeningen",
@@ -2660,7 +2691,7 @@
       "note": "G&B organiseert 3x een workshop bloemschikken kerst",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerst-om-door-een-ringetje-te-halen-zaterdag-12-december-2026-groeningen",
@@ -2676,7 +2707,7 @@
       "note": "G&B organiseert 3x een workshop bloemschikken kerst",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerst-op-de-kazerne-zondag-20-december-2026-velp",
@@ -2692,7 +2723,7 @@
       "note": "Gezellige knusse kerstmarkt",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstbloemen-in-xxl-formaat-donderdag-10-december-2026-gennep",
@@ -2708,7 +2739,7 @@
       "note": "Ga jij dit jaar voor een creatieve kerst? Maak XXL kerstbloemen van crêpe papier",
       "status": "known",
       "firstSeenAt": "2026-11-16T16:16:00.933Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstconcert-kerstdromen-fanfare-vriendenkring-overloon-zaterdag-19-december-202",
@@ -2724,7 +2755,7 @@
       "note": "Laat je meevoeren in de betoverende wereld van 'Kerstdromen",
       "status": "known",
       "firstSeenAt": "2026-11-11T14:38:55.569Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstconcert-kerstdromen-fanfare-vriendenkring-overloon-zondag-20-december-2026-",
@@ -2740,7 +2771,7 @@
       "note": "Laat je meevoeren in de betoverende wereld van 'Kerstdromen",
       "status": "known",
       "firstSeenAt": "2026-11-11T14:38:55.569Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstconcert-baartmans-winter-wonderband-zaterdag-26-december-2026-vierlingsbeek",
@@ -2756,7 +2787,7 @@
       "note": "Van Bowie tot Marley: kerst in Gryphus met de Baartmans Winter Wonderband",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstconcert-harmonie-semper-unitas-vrijdag-25-december-2026-sambeek",
@@ -2772,7 +2803,7 @@
       "note": "Jaarlijks traditioneel kerstconcert van harmonie Semper Unitas op 1e kerstdag",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstconcert-popkoor-zip-landhorst-zondag-20-december-2026-mill",
@@ -2788,7 +2819,7 @@
       "note": "Kerstconcert van popkoor ZIP in cultureel centrum Myllesweerd Mill",
       "status": "known",
       "firstSeenAt": "2026-11-10T15:07:59.824Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstconcert-sounds-of-the-season-zondag-20-december-2026-beers",
@@ -2804,7 +2835,7 @@
       "note": "Uitvoering van traditionele kerstliedjes, naast pop liedjes en thema muziek wint",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstconcert-streekkoor-canthonis-zondag-20-december-2026-oploo",
@@ -2820,7 +2851,7 @@
       "note": "Kerstconcert waarin oude en nieuwe kerstklanken samenkomen",
       "status": "known",
       "firstSeenAt": "2026-12-03T08:01:46.667Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstdemonstratie-bloemschikken-dinsdag-8-december-2026-wanroij",
@@ -2836,7 +2867,7 @@
       "note": "Groei en Bloei LvC organiseert haar jaarlijkse demonstratie kerst bloemschikken",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstmarkt-langenboom-zondag-13-december-2026-langenboom",
@@ -2852,7 +2883,7 @@
       "note": "Sfeervolle kerstmarkt in de grote zaal van de Wis met gezellig foodplein buiten",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstmarkt-met-winterconcerten-in-haps-zondag-13-december-2026-haps",
@@ -2868,7 +2899,7 @@
       "note": "Op zondag 13 december 2026 staat Haps in het teken van de Kerstmarkt",
       "status": "known",
       "firstSeenAt": "2026-11-16T16:16:00.933Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstmert-gennep-zaterdag-12-december-2026-gennep",
@@ -2884,7 +2915,7 @@
       "note": "De gezelligste kerstmarkt van de regio in festival stijl",
       "status": "known",
       "firstSeenAt": "2026-11-30T19:37:59.194Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstmusical-de-laatste-kerstboom-donderdag-17-december-2026-sint-anthonis",
@@ -2900,7 +2931,7 @@
       "note": "Musical \"De laatste kerstboom\" brengt kerstsfeer naar Oelbroeck",
       "status": "known",
       "firstSeenAt": "2026-11-16T16:16:00.933Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-kerstmusical-bethlehem-door-fladder-in-de-corneliuskerk-donderdag-24-december-20",
@@ -2932,7 +2963,7 @@
       "note": "Op zaterdag 19 december staat ons dorp in het teken van het naderende Kerstfeest",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-kerstviering-met-komore-donderdag-24-december-2026-parochie-h-johannes-xxiii",
@@ -2964,7 +2995,7 @@
       "note": "Na anderhalve dag feesten: 2 uur wandelen voor de erwtensoep",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kerstwandeling-tongelaar-zaterdag-26-december-2026-mill",
@@ -2980,7 +3011,7 @@
       "note": "Op tweede kerstdag starten twee traditionele kerstwandelingen op Tongelaar",
       "status": "known",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kim-schuddeboom-hardleers-try-out-donderdag-17-december-2026-cuijk",
@@ -2996,7 +3027,7 @@
       "note": "Dit keer alleen met meer rimpels en zonder pijn; een goede combinatie volgens Kim",
       "status": "known",
       "firstSeenAt": "2026-12-02T03:20:22.247Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kindervuurwerkshow-nachtbloemen-dinsdag-29-december-2026-boxmeer",
@@ -3012,7 +3043,7 @@
       "note": "Kindervuurwerkshow Nachtbloemen keert voor vijfde keer terug in Boxmeer",
       "status": "known",
       "firstSeenAt": "2026-11-30T19:37:59.194Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kom-een-kerstfiguurtje-schilderen-of-pimpen-woensdag-23-december-2026-gennep",
@@ -3028,7 +3059,7 @@
       "note": "Kies jouw favoriete kerstfiguur: kerstman, bal, sneeuwpop, ster, klok of engel",
       "status": "known",
       "firstSeenAt": "2026-11-16T16:16:00.933Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kom-een-kerstfiguurtje-schilderen-of-pimpen-zaterdag-19-december-2026-gennep",
@@ -3044,7 +3075,7 @@
       "note": "Kies jouw favoriete kerstfiguur: een kerstman, sneeuwpop, ster, klok of engel",
       "status": "known",
       "firstSeenAt": "2026-11-16T16:16:00.933Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kom-een-kerstfiguurtje-schilderen-of-pimpen-zondag-20-december-2026-gennep",
@@ -3060,7 +3091,7 @@
       "note": "Kies jouw favoriete kerstfiguur: kerstman, bal, sneeuwpop, ster, klok of engel",
       "status": "known",
       "firstSeenAt": "2026-11-16T16:16:00.933Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-kom-kerstslijm-maken-met-robyn-voor-het-goede-doel-woensdag-23-december-2026-cui",
@@ -3076,7 +3107,7 @@
       "note": "Robyn geeft 2 workshops Kerstslijm maken voor het Glazen Huis en Stichting Muk",
       "status": "known",
       "firstSeenAt": "2026-12-09T21:31:19.807Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-lezing-waar-blijven-de-insecten-in-de-winter-woensdag-20-januari-2027-beers",
@@ -3092,7 +3123,7 @@
       "note": "Door insectendeskundige Harm Alberts en georganiseerd door IVN de Groene Overlaat Cuijk",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-lichtjestocht-cuijk-2026-vrijdag-18-december-2026-cuijk",
@@ -3108,7 +3139,7 @@
       "note": "Met een gids langs de taferelen uit het Kerstverhaal. Gratis deelname",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-lisa-ostermann-de-baas-vrijdag-29-januari-2027-cuijk",
@@ -3124,7 +3155,7 @@
       "note": "Met scherpe grappen, bitterzoete liedjes en onverwachte wendingen kreeg Lisa weer vele handen op elkaar voor ‘De Baas",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-live-muziek-met-bend-r-bij-evive-aan-het-water-zaterdag-12-december-2026-cuijk",
@@ -3140,7 +3171,7 @@
       "note": "BenD’R brengt een swingende mix van Soul, Pop, Rock en herkenbare hits",
       "status": "known",
       "firstSeenAt": "2026-11-06T14:29:40.043Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-live-muziek-met-soundkick-bij-evive-aan-het-water-zondag-20-december-2026-cuijk",
@@ -3156,7 +3187,7 @@
       "note": "Soundkick brengt een swingende mix van pop-rockklassiekers en moderne hits",
       "status": "known",
       "firstSeenAt": "2026-11-06T14:29:40.043Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-live-muziek-van-geert-minten-bij-evive-aan-het-water-zondag-6-december-2026-cuij",
@@ -3172,7 +3203,7 @@
       "note": "Geert Minten brengt met gitaar en mondharmonica de mooiste Top 2000-covers",
       "status": "known",
       "firstSeenAt": "2026-11-06T14:29:40.043Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-makersplaats-creatieve-bubbel-zaterdag-12-december-2026-gennep",
@@ -3188,7 +3219,39 @@
       "note": "Ga onder het genot van een hapje en drankje lekker creatief aan de slag",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
+    },
+    {
+      "id": "land-van-cuijk-2027-01-makersplaats-creatieve-bubbel-zaterdag-23-januari-2027-gennep",
+      "title": "Makersplaats Creatieve Bubbel",
+      "sourceId": "land-van-cuijk-2027-01",
+      "source": "Land van Cuijk Uitagenda 01-2027",
+      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Gennep/2027-01-09/makersplaats-creatieve-bubbel/",
+      "region": "Land van Cuijk",
+      "place": "Gennep",
+      "dateLabel": "zaterdag 23 januari 2027",
+      "timeLabel": "13.30 uur",
+      "reviewStatus": "pending",
+      "note": "Hoofd uit, handen aan! Wat ga jij vandaag maken",
+      "status": "known",
+      "firstSeenAt": "2026-12-21T15:57:41.437Z",
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
+    },
+    {
+      "id": "land-van-cuijk-2027-01-makersplaats-creatieve-bubbel-zaterdag-9-januari-2027-gennep",
+      "title": "Makersplaats Creatieve Bubbel",
+      "sourceId": "land-van-cuijk-2027-01",
+      "source": "Land van Cuijk Uitagenda 01-2027",
+      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Gennep/2027-01-09/makersplaats-creatieve-bubbel/",
+      "region": "Land van Cuijk",
+      "place": "Gennep",
+      "dateLabel": "zaterdag 9 januari 2027",
+      "timeLabel": "13.30 uur",
+      "reviewStatus": "pending",
+      "note": "Hoofd uit, handen aan! Wat ga jij vandaag maken",
+      "status": "known",
+      "firstSeenAt": "2026-12-21T15:57:41.437Z",
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-mart-hillen-the-big-six-vrijdag-29-januari-2027-cuijk",
@@ -3204,7 +3267,7 @@
       "note": "Op safari wil je The Big Five spotten, in het leven van gitaarvirtuoos Mart Hillen draait het om The Big Six",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-mees-kees-7-de-husselrace-zondag-13-december-2026-cuijk",
@@ -3220,7 +3283,7 @@
       "note": "‘De husselrace’ is zo’n heerlijke familiemusical vol humor, muziek en spektakel, waar jong en oud hun vingers bij aflikken",
       "status": "known",
       "firstSeenAt": "2026-11-25T17:30:17.822Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-meisjes-jongens-middag-woensdag-20-januari-2027-cuijk",
@@ -3236,7 +3299,7 @@
       "note": "Kom gezellig meedoen en beleef leuke activiteiten met je vriendjes",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-midwintertorenbeklimming-dinsdag-22-december-2026-gennep",
@@ -3252,7 +3315,7 @@
       "note": "Zet alvast in je agenda dat je de prachtige Martinustoren wilt gaan beklimmen",
       "status": "known",
       "firstSeenAt": "2026-11-03T14:32:39.592Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-mini-midnightshoppen-in-mill-woensdag-16-december-2026-mill",
@@ -3268,7 +3331,23 @@
       "note": "Drie ondernemers zorgen woensdagavond voor extra kerstsfeer",
       "status": "known",
       "firstSeenAt": "2026-12-15T02:27:05.621Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
+    },
+    {
+      "id": "land-van-cuijk-2027-01-movie-melodies-zaterdag-9-januari-2027-langenboom",
+      "title": "Movie Melodies",
+      "sourceId": "land-van-cuijk-2027-01",
+      "source": "Land van Cuijk Uitagenda 01-2027",
+      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Mill%20en%20Sint%20Hubert/2027-01-09/movie-melodies/",
+      "region": "Land van Cuijk",
+      "place": "Langenboom",
+      "dateLabel": "zaterdag 9 januari 2027",
+      "timeLabel": "20.00 uur",
+      "reviewStatus": "pending",
+      "note": "Amicitia Langenboom",
+      "status": "known",
+      "firstSeenAt": "2026-12-21T15:57:41.437Z",
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-muziek-op-zondag-zondag-20-december-2026-sint-hubert",
@@ -3284,7 +3363,7 @@
       "note": "Live muziek in gemeenschapshuis de Jachthoorn , Sint Hubert",
       "status": "known",
       "firstSeenAt": "2026-10-28T13:21:37.944Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-muziek-op-zondag-zondag-24-januari-2027-sint-hubert",
@@ -3300,7 +3379,7 @@
       "note": "Live muziek in gemeenschapshuis de Jachthoorn Sint Hubert",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-muziekcafe-jammm-zondag-6-december-2026-velp",
@@ -3316,7 +3395,7 @@
       "note": "JAMMM! verrast met een kleurrijke mix van wereldmuziek en tango",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-muzikaal-duo-bert-en-koos-bij-uit-op-zondag-zondag-10-januari-2027-haps",
@@ -3332,7 +3411,7 @@
       "note": "Zondagmiddag in De Posthoorn te Haps gratis voor senioren Bert en Koos. Kom ook",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-muzikaal-kerstfeest-het-vocaal-ontvangt-cheers-zaterdag-12-december-2026-gennep",
@@ -3348,7 +3427,23 @@
       "note": "Niets verbindt mensen meer dan muziek",
       "status": "known",
       "firstSeenAt": "2026-11-25T17:30:17.822Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
+    },
+    {
+      "id": "land-van-cuijk-2027-01-naaldvilten-schilderen-met-wol-vrijdag-29-januari-2027-gennep",
+      "title": "Naaldvilten / schilderen met wol",
+      "sourceId": "land-van-cuijk-2027-01",
+      "source": "Land van Cuijk Uitagenda 01-2027",
+      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Gennep/2027-01-29/naaldvilten-schilderen-met-wol/",
+      "region": "Land van Cuijk",
+      "place": "Gennep",
+      "dateLabel": "vrijdag 29 januari 2027",
+      "timeLabel": "19.00 uur",
+      "reviewStatus": "pending",
+      "note": "Workshop schilderen met wol – naaldvilten - door Karline van Studio Karline",
+      "status": "known",
+      "firstSeenAt": "2026-12-21T15:57:41.437Z",
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-nieuwjaarsconcert-muziekvereniging-sint-cecilia-sint-anthonis-zondag-10-januari-",
@@ -3364,7 +3459,23 @@
       "note": "Op zondagmiddag 10 januari Nieuwjaarsconcert in Oelbroeck te Sint Anthonis",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
+    },
+    {
+      "id": "land-van-cuijk-2027-01-nieuwjaarsduik-bij-de-kuilen-in-langenboom-vrijdag-1-januari-2027-langenboom",
+      "title": "Nieuwjaarsduik bij de Kuilen in Langenboom",
+      "sourceId": "land-van-cuijk-2027-01",
+      "source": "Land van Cuijk Uitagenda 01-2027",
+      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Mill%20en%20Sint%20Hubert/2027-01-01/nieuwjaarsduik-bij-de-kuilen-in-langenboom/",
+      "region": "Land van Cuijk",
+      "place": "Langenboom",
+      "dateLabel": "vrijdag 1 januari 2027",
+      "timeLabel": "13.15 uur",
+      "reviewStatus": "pending",
+      "note": "Een kwart eeuw samen het nieuwe jaar induiken. Dat wordt op vrijdag 1 januari 2027 gevierd in natuur- en recreatiegebied De Kuilen in Langenboom",
+      "status": "known",
+      "firstSeenAt": "2026-12-21T15:57:41.437Z",
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-nieuwscafe-land-van-cuijk-vrijdag-18-december-2026-boxmeer",
@@ -3380,7 +3491,7 @@
       "note": "Vrije Entree",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-nova-zingt-kerstliederen-op-22-december-dinsdag-22-december-2026-sint-corneliusk",
@@ -3412,7 +3523,7 @@
       "note": "25 jaar oliebollen van muziekvereniging Vicinia Vianen",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-ontmoetingsmomenten-voor-jongvolwassenen-donderdag-3-december-2026-cuijk",
@@ -3428,7 +3539,7 @@
       "note": "Zin om nieuwe mensen te leren kennen? Dat kan bij Wereldtuin Verdeliet",
       "status": "known",
       "firstSeenAt": "2026-11-06T14:29:40.043Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-opening-expositie-bij-de-wester-zaterdag-9-januari-2027-mill",
@@ -3444,7 +3555,23 @@
       "note": "Op zaterdag 9 januari opent een nieuwe expositie bij de Wester in Mill",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
+    },
+    {
+      "id": "land-van-cuijk-2026-12-oudejaars-pannen-en-deksels-optocht-donderdag-31-december-2026-grave",
+      "title": "Oudejaars Pannen en deksels optocht",
+      "sourceId": "land-van-cuijk-2026-12",
+      "source": "Land van Cuijk Uitagenda 12-2026",
+      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Grave/2026-12-31/oudejaars-pannen-en-deksels-optocht/",
+      "region": "Land van Cuijk",
+      "place": "Grave",
+      "dateLabel": "donderdag 31 december 2026",
+      "timeLabel": "16.00 uur",
+      "reviewStatus": "pending",
+      "note": "Luid het jaar uit in Grave met de Pannen & Deksels optocht op 31 december",
+      "status": "known",
+      "firstSeenAt": "2026-12-21T15:57:41.437Z",
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-ouder-kind-workshop-maak-je-eigen-knuffel-dinsdag-29-december-2026-gennep",
@@ -3460,7 +3587,7 @@
       "note": "Samen maken jullie een knuffel naar jullie idee",
       "status": "known",
       "firstSeenAt": "2026-11-16T16:16:00.933Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-ouder-kind-workshop-maasheggenvlechten-maandag-28-december-2026-vortum-mullem",
@@ -3476,7 +3603,7 @@
       "note": "Samen een stukje Maasheggen vlechten",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-ouder-kind-workshop-maasheggenvlechten-zaterdag-19-december-2026-vortum-mullem",
@@ -3492,7 +3619,7 @@
       "note": "Samen een stukje Maasheggen vlechten",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-ouwe-koeie-uut-de-sloot-bal-zaterdag-12-december-2026-oploo",
@@ -3508,7 +3635,23 @@
       "note": "Feestavond ter gelegenheid van het 66 jarig jubileum van CV De Spurriebuuken",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
+    },
+    {
+      "id": "land-van-cuijk-2027-01-parkinsonisme-cafe-land-van-cuijk-eo-donderdag-7-januari-2027-beugen",
+      "title": "Parkinsonisme Café Land van Cuijk eo",
+      "sourceId": "land-van-cuijk-2027-01",
+      "source": "Land van Cuijk Uitagenda 01-2027",
+      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Boxmeer/2027-01-07/parkinsonisme-cafe-land-van-cuijk-eo/",
+      "region": "Land van Cuijk",
+      "place": "Beugen",
+      "dateLabel": "donderdag 7 januari 2027",
+      "timeLabel": "14.00 uur",
+      "reviewStatus": "pending",
+      "note": "Parkinson Café Land van Cuijk is een laagdrempelige ontmoetingsplek voor mensen met de ziekte van Parkinson(ismen), hun partners, familieleden en mantelzorgers",
+      "status": "known",
+      "firstSeenAt": "2026-12-21T15:57:41.437Z",
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-peutergym-woensdag-2-december-2026-cuijk",
@@ -3524,7 +3667,7 @@
       "note": "Peutergym is een beweegactiviteit voor kinderen van 2 t/m 4 jaar",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-pietenpret-vrijdag-4-december-2026-cuijk",
@@ -3540,7 +3683,7 @@
       "note": "Ben jij een echt pietje? Kom je pietendiploma halen",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-pink-project-the-band-the-story-of-floyd-later-works-vrijdag-22-januari-2027-cui",
@@ -3556,7 +3699,7 @@
       "note": "Pink Project The Band is al ruim dertig jaar een van de toonaangevende Pink Floyd-tributebands",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-poppenkastvoorstelling-jongerencentrum-de-wissel-zondag-13-december-2026-mill",
@@ -3572,7 +3715,7 @@
       "note": "Poppenkastvoorstelling met in de hoofdrol Jan Klaassen",
       "status": "known",
       "firstSeenAt": "2026-11-20T15:40:44.198Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-quiz-witte-gei-t-vrijdag-8-januari-2027-vierlingsbeek",
@@ -3588,7 +3731,7 @@
       "note": "Laat die grijze massa kraken bij Witte Gei't? #17",
       "status": "known",
       "firstSeenAt": "2026-11-23T18:38:01.978Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-rayen-panday-grip-zaterdag-30-januari-2027-cuijk",
@@ -3604,7 +3747,7 @@
       "note": "Met een afwisseling tussen levendige, kwetsbare vertellingen, humor en pianoliedjes brengt Rayen Panday een waardige opvolger voor zijn vorige voorstelling '",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-re-vibe-coverband-classics-komen-tot-leven-zaterdag-16-januari-2027-beers",
@@ -3620,7 +3763,7 @@
       "note": "Re-Vibe brengt de grootste classics live in Lambertuskerk Beers. Zing, swing en geniet",
       "status": "known",
       "firstSeenAt": "2026-12-02T03:20:22.247Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-remy-evers-graag-gedaan-vrijdag-11-december-2026-boxmeer",
@@ -3636,7 +3779,7 @@
       "note": "Remy Evers terug in het Weijertheater",
       "status": "known",
       "firstSeenAt": "2026-11-20T15:40:44.198Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-rhythm-of-freedom-slagerij-van-kampen-donderdag-10-december-2026-cuijk",
@@ -3652,7 +3795,7 @@
       "note": "In ‘Rhythm of Freedom’ komt de drang naar ultieme vrijheid van Slagerij van Kampen tot uiting",
       "status": "known",
       "firstSeenAt": "2026-11-25T17:30:17.822Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-santarun-land-van-cuijk-in-boxmeer-zondag-20-december-2026-boxmeer",
@@ -3668,7 +3811,7 @@
       "note": "De Rotary Santa Run is een gezellige fun run door Boxmeer",
       "status": "known",
       "firstSeenAt": "2026-12-02T03:20:22.247Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-scapino-ballet-la-mer-woensdag-9-december-2026-cuijk",
@@ -3684,7 +3827,7 @@
       "note": "Een meeslepende hybride van dans, muziek, couture en videokunst, die uitnodigt tot reflectie over ons eigen handelen",
       "status": "known",
       "firstSeenAt": "2026-11-25T17:30:17.822Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-schrijver-eva-posthuma-de-boer-op-bezoek-in-bibliotheek-grave-maandag-18-januari",
@@ -3700,7 +3843,7 @@
       "note": "Op 18 januari komt Eva Posthuma de Boer vertellen over haar meest recente boeken",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-singer-songwritersday-zondag-24-januari-2027-mill",
@@ -3716,7 +3859,7 @@
       "note": "CORNELIUS LEONARDUS - MARCELLE - GERCOH",
       "status": "known",
       "firstSeenAt": "2026-11-23T18:38:01.978Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-sneeuwbol-knutselen-maandag-21-december-2026-cuijk",
@@ -3732,7 +3875,7 @@
       "note": "Altijd al eens zelf zo'n leuke sneeuwbol willen maken? Kom naar Bij van Jansen",
       "status": "known",
       "firstSeenAt": "2026-12-09T21:31:19.807Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-spaans-kerstconcert-in-bagijnenkerk-donderdag-17-december-2026-grave",
@@ -3748,7 +3891,7 @@
       "note": "Monica Coronado & Manito met een speciaal kerstprogramma Concierto Navideño",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-speel-samen-tafeltennis-bij-wtc-winssen-donderdag-24-december-2026-ontmoetingsce",
@@ -3780,7 +3923,7 @@
       "note": "Op vrijdagavond 18 december vindt een bijzondere stadswandeling plaats in Grave",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-susan-smit-boek-praat-zondag-31-januari-2027-cuijk",
@@ -3796,7 +3939,7 @@
       "note": "Tot haar bekendste boeken behoren ‘Heks van Limbricht’ en ‘Tropenbruid",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-talkshow-uut-ut-kopke-van-jeu-zondag-27-december-2026-vierlingsbeek",
@@ -3812,7 +3955,7 @@
       "note": "Bijdetijdse talkshow voor en door Vierlingsbeek en Groeningen",
       "status": "known",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-tbs-met-job-knoester-vrijdag-11-december-2026-cuijk",
@@ -3828,7 +3971,7 @@
       "note": "Job Knoester, als strafrechtadvocaat gespecialiseerd in complexe tbs-zaken",
       "status": "known",
       "firstSeenAt": "2026-11-25T17:30:17.822Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-the-dubliners-experience-zondag-31-januari-2027-cuijk",
@@ -3844,7 +3987,7 @@
       "note": "The Songs and Stories of the Dubliners",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-titanique-donderdag-17-december-2026-cuijk",
@@ -3860,7 +4003,7 @@
       "note": "Renée van Wegberg, Calvin Kromheer e.a",
       "status": "known",
       "firstSeenAt": "2026-11-27T15:56:30.063Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-titanique-woensdag-16-december-2026-cuijk",
@@ -3876,7 +4019,7 @@
       "note": "Renée van Wegberg, Calvin Kromheer e.a",
       "status": "known",
       "firstSeenAt": "2026-11-27T15:56:30.063Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-top-2000-live-listen-to-the-music-woensdag-13-januari-2027-cuijk",
@@ -3892,7 +4035,7 @@
       "note": "Top 2000 Live wordt een spetterende ode aan tig jaar popgeschiedenis",
       "status": "known",
       "firstSeenAt": "2026-12-16T17:28:54.735Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-tuftworkshop-zaterdag-12-december-2026-gennep",
@@ -3908,7 +4051,7 @@
       "note": "Kunstenaar Marlou Breuls (House of Rubber) geeft tuftworkshops bij Makersplaats",
       "status": "known",
       "firstSeenAt": "2026-12-04T15:35:16.684Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-uit-op-zondag-zondag-27-december-2026-mill",
@@ -3924,7 +4067,7 @@
       "note": "Op 27 december 2026 gezellige muzikale middag met het koor Vur Sles",
       "status": "known",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-uit-op-zondag-met-popkoor-juvia-voor-senioren-zondag-6-december-2026-beers",
@@ -3940,7 +4083,7 @@
       "note": "Zondagmiddag genieten van Popkoor Juvia uit Vianen in St. Lambertuskerk te Beers",
       "status": "known",
       "firstSeenAt": "2026-11-06T14:29:40.043Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-unox-nieuwjaarsduik-bij-evive-vrijdag-1-januari-2027-cuijk",
@@ -3956,7 +4099,7 @@
       "note": "Nieuw jaar, frisse start. En hoe fris? Dat bepaal je op 1 januari zelf",
       "status": "known",
       "firstSeenAt": "2026-12-18T13:12:02.169Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-verhalenvertellers-rondleiding-kasteel-aldendriel-woensdag-9-december-2026-mill",
@@ -3972,7 +4115,7 @@
       "note": "Kom genieten van de rust, geschiedenis, het groen en ontdek Kasteel Aldendriel",
       "status": "known",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-verlichte-boerderijenroute-land-van-cuijk-maandag-28-december-2026-wanroij",
@@ -3988,7 +4131,7 @@
       "note": "Op 28 december organiseren de boeren de Verlichte Boerderijenroute",
       "status": "known",
       "firstSeenAt": "2026-11-13T14:49:06.304Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-vogelexcursie-rondom-de-kraaijenbergse-plassen-zondag-13-december-2026-linden",
@@ -4004,7 +4147,7 @@
       "note": "Naast wintergasten en vaste gasten hopen we ook de IJsvogel te spotten",
       "status": "known",
       "firstSeenAt": "2026-11-16T16:16:00.933Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-vos-haas-3-samen-in-het-bos-woensdag-30-december-2026-cuijk",
@@ -4020,7 +4163,7 @@
       "note": "Vos en Haas, bekend uit de populaire boeken van Sylvia Vanden Heede, veroveren al jaren de harten van kinderen",
       "status": "known",
       "firstSeenAt": "2026-12-02T03:20:22.247Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-wandelen-in-de-mooie-natuur-donderdag-24-december-2026-ontmoetingscentrum-de-pau",
@@ -4052,7 +4195,7 @@
       "note": "De Blue Wellnessboot in Mill organiseert een unieke opgietdag",
       "status": "known",
       "firstSeenAt": "2026-11-24T18:06:28.243Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-winterwoensdag-bij-samentuin-boxmeer-woensdag-2-december-2026-boxmeer",
@@ -4068,7 +4211,7 @@
       "note": "In de bieb van Boxmeer. Een ochtend over gezond leven door voeding en leefstijl",
       "status": "known",
       "firstSeenAt": "2026-11-25T17:30:17.822Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-workshop-maak-je-eigen-kerstkrans-maandag-14-december-2026-oeffelt",
@@ -4084,7 +4227,7 @@
       "note": "Een sfeervol avondje uit waarbij je jouw eigen unieke kerstkrans maakt",
       "status": "known",
       "firstSeenAt": "2026-11-27T15:56:30.063Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-workshop-maak-je-eigen-kerstkrans-maandag-7-december-2026-oeffelt",
@@ -4100,7 +4243,7 @@
       "note": "Een sfeervol avondje uit waarbij je jouw eigen unieke kerstkrans maakt",
       "status": "known",
       "firstSeenAt": "2026-11-27T15:56:30.063Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-workshop-maak-je-eigen-kerstkrans-woensdag-2-december-2026-oeffelt",
@@ -4116,7 +4259,7 @@
       "note": "Een sfeervol avondje uit waarbij je jouw eigen unieke kerstkrans maakt",
       "status": "known",
       "firstSeenAt": "2026-11-27T15:56:30.063Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-workshop-maak-je-eigen-kerstkrans-woensdag-9-december-2026-oeffelt",
@@ -4132,7 +4275,7 @@
       "note": "Een sfeervol avondje uit waarbij je jouw eigen unieke kerstkrans maakt",
       "status": "known",
       "firstSeenAt": "2026-11-27T15:56:30.063Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2026-12-zachtjes-gaan-de-paardenvoetjes-woensdag-2-december-2026-boxmeer",
@@ -4148,7 +4291,7 @@
       "note": "Kindervoorstelling",
       "status": "known",
       "firstSeenAt": "2026-11-20T15:40:44.198Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-zelfbescherming-train-ninjutsu-in-nijmegen-dinsdag-22-december-2026-ploegstraat-",
@@ -4180,7 +4323,7 @@
       "note": "Een bijzondere wandeling voor mensen met een visuele beperking",
       "status": "known",
       "firstSeenAt": "2026-11-24T18:06:28.243Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
+      "lastSeenAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-zumba-in-de-leghe-polder-in-beuningen-dinsdag-22-december-2026-sociaal-cultureel",
@@ -4667,7 +4810,7 @@
       "status": "missing",
       "firstSeenAt": "2026-06-11T13:13:20.801Z",
       "lastSeenAt": "2026-10-06T19:00:48.495Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-beleef-de-landelijke-open-voedselbossendag-in-gelderland-zaterdag-5-september-20",
@@ -4766,7 +4909,7 @@
       "status": "missing",
       "firstSeenAt": "2026-06-11T13:13:20.801Z",
       "lastSeenAt": "2026-10-06T19:00:48.495Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "nimma-sportzomer-beweegfestival",
@@ -4780,7 +4923,7 @@
       "status": "missing",
       "firstSeenAt": "2026-06-11T13:13:20.801Z",
       "lastSeenAt": "2026-10-06T19:00:48.495Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-bezoek-de-rommelmarkt-alde-steeg-zaterdag-19-september-2026-alde-steeg-van-zorgg",
@@ -5610,7 +5753,7 @@
       "status": "missing",
       "firstSeenAt": "2026-06-11T13:13:20.801Z",
       "lastSeenAt": "2026-10-06T19:00:48.495Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-gratis-zelfverdediging-voor-vrouwen-en-meisjes-vanaf-14-jaar-zaterdag-28-novembe",
@@ -6916,7 +7059,7 @@
       "status": "missing",
       "firstSeenAt": "2026-06-11T13:13:20.801Z",
       "lastSeenAt": "2026-10-06T19:00:48.495Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-jongerenactiviteiten-vrijdagavond-vrijdag-18-december-2026-jeugd-activiteiten-ce",
@@ -8004,7 +8147,7 @@
       "status": "missing",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
       "lastSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "land-van-cuijk-2027-01-live-muziek-met-monkey-business-zondag-17-januari-2027-cuijk",
@@ -8021,7 +8164,7 @@
       "status": "missing",
       "firstSeenAt": "2026-12-08T18:56:26.292Z",
       "lastSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-loop-mee-met-de-sunset-march-maandag-5-oktober-2026-de-oversteek",
@@ -8055,7 +8198,7 @@
       "status": "missing",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
       "lastSeenAt": "2026-11-12T15:30:03.907Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-modeshow-beuningen-inspireert-najaar-zaterdag-26-september-2026-julianaplein",
@@ -8089,7 +8232,7 @@
       "status": "missing",
       "firstSeenAt": "2026-12-03T08:01:46.667Z",
       "lastSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-najaarsexcursie-beklim-de-weurtse-heuvel-zondag-20-september-2026-scouting-beuni",
@@ -8140,7 +8283,7 @@
       "status": "missing",
       "firstSeenAt": "2026-12-07T20:03:18.238Z",
       "lastSeenAt": "2026-12-16T02:31:48.687Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "nimma-sportzomer-nk-wielrennen",
@@ -8154,7 +8297,7 @@
       "status": "missing",
       "firstSeenAt": "2026-06-11T13:13:20.801Z",
       "lastSeenAt": "2026-07-27T10:26:13.644Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-nog-kaarten-voor-21-11-vier-het-30-jarig-jubileum-met-popkoor-genoot-zaterdag-21",
@@ -8970,7 +9113,7 @@
       "status": "missing",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
       "lastSeenAt": "2026-11-18T14:54:51.991Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-play-in-voor-muzikanten-in-mfa-039-t-hart-in-ewijk-zaterdag-21-november-2026-mfa",
@@ -9123,7 +9266,7 @@
       "status": "missing",
       "firstSeenAt": "2026-12-16T02:31:48.687Z",
       "lastSeenAt": "2026-12-17T13:38:30.334Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-speel-samen-tafeltennis-bij-wtc-winssen-donderdag-17-december-2026-ontmoetingsce",
@@ -10075,7 +10218,7 @@
       "status": "missing",
       "firstSeenAt": "2026-10-26T13:26:34.724Z",
       "lastSeenAt": "2026-11-26T17:12:38.569Z",
-      "lastMissingAt": "2026-12-21T15:57:41.437Z"
+      "lastMissingAt": "2026-12-22T14:28:56.343Z"
     },
     {
       "id": "beuningen-samen-jongeren-zelfbescherming-train-ninjutsu-in-nijmegen-dinsdag-15-december-2026-ploegstraat-",
@@ -10961,38 +11104,6 @@
       "lastSeenAt": "2026-12-21T15:57:41.437Z"
     },
     {
-      "id": "land-van-cuijk-2027-01-carnavalslezing-tradities-in-beweging-dinsdag-12-januari-2027-gennep",
-      "title": "Carnavalslezing: tradities in beweging",
-      "sourceId": "land-van-cuijk-2027-01",
-      "source": "Land van Cuijk Uitagenda 01-2027",
-      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Gennep/2027-01-12/carnavalslezing-tradities-in-beweging/",
-      "region": "Land van Cuijk",
-      "place": "Gennep",
-      "dateLabel": "dinsdag 12 januari 2027",
-      "timeLabel": "19.30 uur",
-      "reviewStatus": "pending",
-      "note": "Op 12 januari 2027 vertelt Sjaak Kroon over de geschiedenis van carnaval",
-      "status": "new",
-      "firstSeenAt": "2026-12-21T15:57:41.437Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
-    },
-    {
-      "id": "land-van-cuijk-2027-01-cozy-colouring-donderdag-28-januari-2027-gennep",
-      "title": "Cozy Colouring",
-      "sourceId": "land-van-cuijk-2027-01",
-      "source": "Land van Cuijk Uitagenda 01-2027",
-      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Gennep/2027-01-28/cozy-colouring/",
-      "region": "Land van Cuijk",
-      "place": "Gennep",
-      "dateLabel": "donderdag 28 januari 2027",
-      "timeLabel": "19.00 uur",
-      "reviewStatus": "pending",
-      "note": "Begin het nieuwe jaar goed met een rustgevend avondje cozy colouring",
-      "status": "new",
-      "firstSeenAt": "2026-12-21T15:57:41.437Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
-    },
-    {
       "id": "beuningen-samen-jongeren-ewijk-schittert-samen-een-stralend-nieuw-jaar-in-zaterdag-2-januari-2027-mfa-039",
       "title": "Ewijk schittert! – Samen een stralend nieuw jaar in ✨",
       "sourceId": "beuningen-samen-jongeren",
@@ -11089,86 +11200,6 @@
       "lastSeenAt": "2026-12-21T15:57:41.437Z"
     },
     {
-      "id": "land-van-cuijk-2027-01-makersplaats-creatieve-bubbel-zaterdag-23-januari-2027-gennep",
-      "title": "Makersplaats Creatieve Bubbel",
-      "sourceId": "land-van-cuijk-2027-01",
-      "source": "Land van Cuijk Uitagenda 01-2027",
-      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Gennep/2027-01-09/makersplaats-creatieve-bubbel/",
-      "region": "Land van Cuijk",
-      "place": "Gennep",
-      "dateLabel": "zaterdag 23 januari 2027",
-      "timeLabel": "13.30 uur",
-      "reviewStatus": "pending",
-      "note": "Hoofd uit, handen aan! Wat ga jij vandaag maken",
-      "status": "new",
-      "firstSeenAt": "2026-12-21T15:57:41.437Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
-    },
-    {
-      "id": "land-van-cuijk-2027-01-makersplaats-creatieve-bubbel-zaterdag-9-januari-2027-gennep",
-      "title": "Makersplaats Creatieve Bubbel",
-      "sourceId": "land-van-cuijk-2027-01",
-      "source": "Land van Cuijk Uitagenda 01-2027",
-      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Gennep/2027-01-09/makersplaats-creatieve-bubbel/",
-      "region": "Land van Cuijk",
-      "place": "Gennep",
-      "dateLabel": "zaterdag 9 januari 2027",
-      "timeLabel": "13.30 uur",
-      "reviewStatus": "pending",
-      "note": "Hoofd uit, handen aan! Wat ga jij vandaag maken",
-      "status": "new",
-      "firstSeenAt": "2026-12-21T15:57:41.437Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
-    },
-    {
-      "id": "land-van-cuijk-2027-01-movie-melodies-zaterdag-9-januari-2027-langenboom",
-      "title": "MOVIE MELODIES",
-      "sourceId": "land-van-cuijk-2027-01",
-      "source": "Land van Cuijk Uitagenda 01-2027",
-      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Mill%20en%20Sint%20Hubert/2027-01-09/movie-melodies/",
-      "region": "Land van Cuijk",
-      "place": "Langenboom",
-      "dateLabel": "zaterdag 9 januari 2027",
-      "timeLabel": "20.00 uur",
-      "reviewStatus": "pending",
-      "note": "Amicitia Langenboom",
-      "status": "new",
-      "firstSeenAt": "2026-12-21T15:57:41.437Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
-    },
-    {
-      "id": "land-van-cuijk-2027-01-naaldvilten-schilderen-met-wol-vrijdag-29-januari-2027-gennep",
-      "title": "Naaldvilten / schilderen met wol",
-      "sourceId": "land-van-cuijk-2027-01",
-      "source": "Land van Cuijk Uitagenda 01-2027",
-      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Gennep/2027-01-29/naaldvilten-/-schilderen-met-wol/",
-      "region": "Land van Cuijk",
-      "place": "Gennep",
-      "dateLabel": "vrijdag 29 januari 2027",
-      "timeLabel": "19.00 uur",
-      "reviewStatus": "pending",
-      "note": "Workshop schilderen met wol – naaldvilten - door Karline van Studio Karline",
-      "status": "new",
-      "firstSeenAt": "2026-12-21T15:57:41.437Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
-    },
-    {
-      "id": "land-van-cuijk-2027-01-nieuwjaarsduik-bij-de-kuilen-in-langenboom-vrijdag-1-januari-2027-langenboom",
-      "title": "Nieuwjaarsduik bij de Kuilen in Langenboom",
-      "sourceId": "land-van-cuijk-2027-01",
-      "source": "Land van Cuijk Uitagenda 01-2027",
-      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Mill%20en%20Sint%20Hubert/2027-01-01/nieuwjaarsduik-bij-de-kuilen-in-langenboom/",
-      "region": "Land van Cuijk",
-      "place": "Langenboom",
-      "dateLabel": "vrijdag 1 januari 2027",
-      "timeLabel": "13.15 uur",
-      "reviewStatus": "pending",
-      "note": "Een kwart eeuw samen het nieuwe jaar induiken. Dat wordt op vrijdag 1 januari 2027 gevierd in natuur- en recreatiegebied De Kuilen in Langenboom",
-      "status": "new",
-      "firstSeenAt": "2026-12-21T15:57:41.437Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
-    },
-    {
       "id": "beuningen-samen-jongeren-ontdek-de-nieuwe-praotcast-dinsdag-5-januari-2027-online-activiteit",
       "title": "Ontdek de nieuwe Praotcast!",
       "sourceId": "beuningen-samen-jongeren",
@@ -11180,38 +11211,6 @@
       "timeLabel": "van 00:00 tot 23:00 uur (maandelijks)",
       "reviewStatus": "pending",
       "note": "Nog te beoordelen voor opname in het weekoverzicht.",
-      "status": "new",
-      "firstSeenAt": "2026-12-21T15:57:41.437Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
-    },
-    {
-      "id": "land-van-cuijk-2026-12-oudejaars-pannen-en-deksels-optocht-donderdag-31-december-2026-grave",
-      "title": "Oudejaars Pannen en deksels optocht",
-      "sourceId": "land-van-cuijk-2026-12",
-      "source": "Land van Cuijk Uitagenda 12-2026",
-      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Grave/2026-12-31/oudejaars-pannen-en-deksels-optocht/",
-      "region": "Land van Cuijk",
-      "place": "Grave",
-      "dateLabel": "donderdag 31 december 2026",
-      "timeLabel": "16.00 uur",
-      "reviewStatus": "pending",
-      "note": "Luid het jaar uit in Grave met de Pannen & Deksels optocht op 31 december",
-      "status": "new",
-      "firstSeenAt": "2026-12-21T15:57:41.437Z",
-      "lastSeenAt": "2026-12-21T15:57:41.437Z"
-    },
-    {
-      "id": "land-van-cuijk-2027-01-parkinsonisme-cafe-land-van-cuijk-eo-donderdag-7-januari-2027-beugen",
-      "title": "Parkinsonisme Café Land van Cuijk eo",
-      "sourceId": "land-van-cuijk-2027-01",
-      "source": "Land van Cuijk Uitagenda 01-2027",
-      "sourceUrl": "https://www.landvancuijk.nl/uitagenda/Boxmeer/2027-01-07/parkinsonisme-cafe-land-van-cuijk-eo/",
-      "region": "Land van Cuijk",
-      "place": "Beugen",
-      "dateLabel": "donderdag 7 januari 2027",
-      "timeLabel": "14.00 uur",
-      "reviewStatus": "pending",
-      "note": "Parkinson Café Land van Cuijk is een laagdrempelige ontmoetingsplek voor mensen met de ziekte van Parkinson(ismen), hun partners, familieleden en mantelzorgers",
       "status": "new",
       "firstSeenAt": "2026-12-21T15:57:41.437Z",
       "lastSeenAt": "2026-12-21T15:57:41.437Z"
