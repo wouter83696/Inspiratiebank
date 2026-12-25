@@ -1,5 +1,5 @@
 window.BCJN_BEHEER_BASE = {
-  "generated": "24 december 2026",
+  "generated": "25 december 2026",
   "weeks": [
     {
       "id": "w29",
@@ -6727,17 +6727,17 @@ window.BCJN_BEHEER_BASE = {
     }
   ],
   "sourceCheck": {
-    "lastCheckedAt": "2026-12-24T14:14:20.035Z",
+    "lastCheckedAt": "2026-12-25T14:11:18.081Z",
     "reviewFile": "website-bestanden/data/offers_pending_review.json",
     "sourcesChecked": 40,
-    "sourcesWithChanges": 29,
+    "sourcesWithChanges": 31,
     "newCandidateCount": 0
   },
   "sourceReview": {
-    "generatedAt": "2026-12-24T14:14:20.035Z",
+    "generatedAt": "2026-12-25T14:11:18.081Z",
     "pendingCount": 253,
     "newCount": 0,
-    "changedSourceCount": 29,
+    "changedSourceCount": 31,
     "changedSources": [
       {
         "id": "beuningen-samen-jongeren",
@@ -6748,7 +6748,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 32,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "billybird-hemelrijk",
@@ -6759,7 +6759,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "de-wijchense-berg",
@@ -6770,7 +6770,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "escape-boot-nijmegen",
@@ -6781,7 +6781,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "focus-arnhem-agenda",
@@ -6792,7 +6792,18 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
+      },
+      {
+        "id": "gamestate-arnhem",
+        "name": "Gamestate Arnhem",
+        "url": "https://www.gamestate.com/nl/arnhem",
+        "region": "In de regio (10-30 km)",
+        "mode": "fingerprint",
+        "newItemCount": 0,
+        "itemCount": 0,
+        "pageChanged": true,
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "beuningen-events",
@@ -6803,7 +6814,18 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
+      },
+      {
+        "id": "gemeente-nijmegen-events",
+        "name": "Gemeente Nijmegen evenementenkalender",
+        "url": "https://www.nijmegen.nl/diensten/evenementen/evenementenkalender/",
+        "region": "Nijmegen",
+        "mode": "fingerprint",
+        "newItemCount": 0,
+        "itemCount": 0,
+        "pageChanged": true,
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "into-nijmegen-agenda",
@@ -6814,7 +6836,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "land-van-cuijk-2027-01",
@@ -6825,7 +6847,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 69,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "land-van-cuijk-2026-12",
@@ -6836,7 +6858,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 152,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "lux-programma",
@@ -6847,7 +6869,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "museumpark-orientalis-agenda",
@@ -6858,7 +6880,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "musis-stadstheater-agenda",
@@ -6869,7 +6891,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "natuurmonumenten-agenda",
@@ -6880,7 +6902,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "nijmegen-outdoor",
@@ -6891,7 +6913,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "olround-nijmegen",
@@ -6902,7 +6924,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "ouwehands-dierenpark",
@@ -6913,7 +6935,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "planet-awesome",
@@ -6924,7 +6946,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "pretpark-tivoli",
@@ -6935,7 +6957,18 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
+      },
+      {
+        "id": "rox-escape-nijmegen",
+        "name": "ROX Escape Nijmegen",
+        "url": "https://roxescape.nl/",
+        "region": "Dichtbij (0-10 km)",
+        "mode": "fingerprint",
+        "newItemCount": 0,
+        "itemCount": 0,
+        "pageChanged": true,
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "rozet-agenda",
@@ -6946,7 +6979,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "staatsbosbeheer-activiteiten",
@@ -6957,7 +6990,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "sup-surf-nijmegen",
@@ -6968,7 +7001,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "visit-arnhem-events",
@@ -6979,7 +7012,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "visit-arnhem-zomertips",
@@ -6990,7 +7023,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "visit-nijmegen-events",
@@ -7001,7 +7034,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "visit-nijmegen-zomertips",
@@ -7012,7 +7045,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "vue-nijmegen",
@@ -7023,18 +7056,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
-      },
-      {
-        "id": "watermuseum-activiteiten",
-        "name": "Watermuseum activiteiten",
-        "url": "https://watermuseum.nl/activiteiten/",
-        "region": "Arnhem",
-        "mode": "fingerprint",
-        "newItemCount": 0,
-        "itemCount": 0,
-        "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "you-jump-nijmegen",
@@ -7045,7 +7067,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       },
       {
         "id": "zooparc-overloon",
@@ -7056,7 +7078,7 @@ window.BCJN_BEHEER_BASE = {
         "newItemCount": 0,
         "itemCount": 0,
         "pageChanged": true,
-        "lastCheckedAt": "2026-12-24T14:14:20.035Z"
+        "lastCheckedAt": "2026-12-25T14:11:18.081Z"
       }
     ]
   }
